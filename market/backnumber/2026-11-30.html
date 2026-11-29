@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>株とドル円デイリー情報 ｜ 2026年11月30日（月） 第23号</title>
+<style>
+ :root{
+ --ink:#1e2a2a;
+ --accent:#0f4c5c;
+ --accent-soft:#3d7d8f;
+ --cream:#edf3f4;
+ --paper:#ffffff;
+ --gold:#b8923c;
+ --up:#c0392b;
+ --down:#2471a3;
+ }
+ *{box-sizing:border-box;margin:0;padding:0;}
+ body{font-family:'メイリオ',Meiryo,'Hiragino Kaku Gothic ProN',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;}
+ header{background:linear-gradient(135deg,#082f3a,#0f4c5c 55%,#3d7d8f);color:#fff;padding:30px 20px 26px;text-align:center;position:relative;overflow:hidden;}
+ header::after{content:"📈";position:absolute;right:16px;bottom:-6px;font-size:3.4rem;opacity:.18;}
+ header .kicker{font-size:.72rem;letter-spacing:.28em;opacity:.85;}
+ header h1{font-size:1.6rem;letter-spacing:.05em;margin:6px 0 4px;}
+ header p{font-size:.83rem;opacity:.92;}
+ .wrap{max-width:840px;margin:0 auto;padding:0;}
+ section{padding:26px 16px 10px;}
+ section.paper{background:var(--paper);}
+ section.cream{background:var(--cream);}
+ .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.74rem;font-weight:bold;letter-spacing:.12em;padding:5px 14px;border-radius:4px 4px 4px 0;box-shadow:0 2px 5px rgba(15,76,92,.25);white-space:nowrap;}
+ .cat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:8px 0 16px;}
+ .cat h2{font-size:1.12rem;color:var(--ink);font-weight:bold;}
+ .cat h2 em{color:var(--accent);font-style:normal;}
+ .cat small{color:#7d9599;font-size:.74rem;font-weight:normal;}
+ .item{position:relative;background:#fff;border:1px solid #d5e2e5;border-radius:10px;margin-bottom:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .cream .item{background:#fafdfd;}
+ .num{position:absolute;left:8px;top:2px;font-size:2.6rem;font-weight:900;color:var(--accent);opacity:.11;line-height:1;pointer-events:none;}
+ summary{cursor:pointer;padding:14px 44px 14px 54px;font-weight:bold;font-size:.98rem;list-style:none;position:relative;color:var(--ink);}
+ summary::-webkit-details-marker{display:none;}
+ summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--accent-soft);font-weight:bold;font-size:1.1rem;}
+ details[open] summary::after{content:"－";}
+ summary:hover{background:#f0f7f8;}
+ .body{padding:6px 18px 18px 54px;font-size:.91rem;color:#39494c;border-top:1px dashed #dbe7e9;}
+ .body a{color:var(--accent);word-break:break-all;}
+ b{color:var(--accent);}
+ .memo{display:block;background:#eef5f6;border-left:4px solid var(--accent-soft);border-radius:0 6px 6px 0;padding:8px 12px;margin-top:12px;font-size:.86rem;color:#0f4c5c;}
+ .memo b{color:#082f3a;}
+ .tag{display:inline-block;background:#e5eff1;color:var(--accent);border:1px solid #a9c8cf;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-warn{display:inline-block;background:#fdeede;color:#c05a1a;border:1px solid #f0c496;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-gold{display:inline-block;background:#f7efd7;color:#8a6a12;border:1px solid var(--gold);border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .nums{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5e2e5;font-size:.9rem;}
+ .nums th,.nums td{padding:9px 10px;border-bottom:1px solid #e3ecee;text-align:left;vertical-align:top;}
+ .nums th{background:#f0f7f8;color:var(--accent);font-size:.76rem;letter-spacing:.06em;font-weight:bold;}
+ .nums td.v{font-weight:bold;white-space:nowrap;}
+ .nums .up{color:var(--up);font-weight:bold;white-space:nowrap;}
+ .nums .down{color:var(--down);font-weight:bold;white-space:nowrap;}
+ .nums .flat{color:#7d9599;white-space:nowrap;}
+ .nums small{color:#7d9599;font-size:.72rem;font-weight:normal;}
+ .src{font-size:.74rem;color:#7d9599;margin:8px 2px 4px;}
+ .src a{color:var(--accent-soft);word-break:break-all;}
+ .chance{border:1px solid #d9e0c0;border-radius:10px;margin:6px 0 10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .chance .head{background:var(--accent);color:#fff;font-weight:bold;font-size:.86rem;letter-spacing:.06em;padding:8px 16px;}
+ .chance .in{background:#fffdf6;padding:12px 16px;font-size:.9rem;color:#4a4326;}
+ .chance .in b{color:#8a6a12;}
+ .yotei{list-style:none;background:#fff;border:1px solid #d5e2e5;border-radius:10px;padding:6px 14px;}
+ .yotei li{padding:8px 0;border-bottom:1px dashed #dbe7e9;font-size:.9rem;}
+ .yotei li:last-child{border-bottom:none;}
+ .yotei .t{display:inline-block;min-width:8.5em;color:var(--accent);font-weight:bold;}
+ .yotei .hot{color:#c05a1a;font-weight:bold;}
+ .pull{position:relative;max-width:680px;margin:22px 16px 4px;padding:18px 22px;border:1px solid #c3d8dc;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;background:#fff;font-size:1rem;color:var(--ink);}
+ @media (min-width:720px){.pull{margin:22px auto 4px;}}
+ .pull small{display:block;text-align:right;margin-top:8px;color:#7d9599;font-size:.78rem;font-weight:normal;}
+ footer{background:#082f3a;color:#d3e2e6;text-align:center;font-size:.76rem;padding:20px 16px 26px;margin-top:14px;}
+ footer .brand{font-weight:bold;letter-spacing:.14em;color:#fff;font-size:.9rem;margin-bottom:4px;}
+ .bn{text-align:center;padding:16px;background:#edf3f4;}
+ .bn a{color:#0f4c5c;font-weight:bold;text-decoration:none;border:1px solid #a9c8cf;background:#e5eff1;border-radius:6px;padding:8px 18px;display:inline-block;}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">MARKET DAILY ｜ 株式・ドル円</div>
+ <h1>📈 株とドル円デイリー情報</h1>
+ <p>2026年11月30日（月） ｜ 第23号 ｜ 株式市場の全体とドル円の重要ニュース</p>
+</header>
+<div class="wrap">
+
+<section class="paper">
+<div class="cat"><span class="badge">けさの数字</span><h2>週明けのドル円は159円台半ばで静かなスタート。けさ10時5分の植田総裁が最初の山場</h2><small>11/30 6:20 時点</small></div>
+<table class="nums">
+<tr><th>指標</th><th>値</th><th>前日比</th></tr>
+<tr><td>日経平均<br><small>11/27（金）終値</small></td><td class="v">58,711.11</td><td class="up">+1,211.95（+2.11%）</td></tr>
+<tr><td>TOPIX<br><small>11/27（金）終値</small></td><td class="v">3,815.20</td><td class="up">+64.80（+1.73%）</td></tr>
+<tr><td>NYダウ<br><small>11/27（金）終値・米国時間</small></td><td class="v">50,774.94</td><td class="up">+591.99（+1.18%）<br><small>25日の終値比</small></td></tr>
+<tr><td>S&amp;P500<br><small>11/27（金）終値・米国時間</small></td><td class="v">7,297.49</td><td class="up">+114.71（+1.60%）<br><small>25日の終値比</small></td></tr>
+<tr><td>ナスダック総合<br><small>11/27（金）終値・米国時間</small></td><td class="v">24,129.50</td><td class="up">+543.70（+2.31%）<br><small>25日の終値比</small></td></tr>
+<tr><td>ドル円<br><small>11/30（月）6:00 時点</small></td><td class="v">159.42〜159.60円</td><td class="down">−0.09円<br><small>前日比・共同通信</small></td></tr>
+<tr><td>米10年債利回り<br><small>11/27（金）・米国時間</small></td><td class="v">4.93〜4.94%前後</td><td class="up">+0.1前後<br><small>25日比</small></td></tr>
+</table>
+<p class="src">※週末をはさんだため、株と金利は金曜の終値です（土日の号と同じ値）。新しい数字はけさのドル円だけです。ドル円は共同通信の6時の値で、金曜のNYの引け（OANDA 159円55銭・日本インタビュ新聞社 159円56銭前後）とほぼ同じ水準です。米10年債は日本インタビュ新聞社が4.94%、みんかぶが「4.93%付近」としているおおよその値です。日経平均・TOPIXは財経新聞（フィスコ）と外為どっとコム、米国株はみんかぶと日本インタビュ新聞社で一致しています。出典：<a href="https://www.oanda.jp/lab-education/market_news/kn_2026113002000008/" target="_blank" rel="noopener">共同通信「為替相場 30日（日本時間 6時）」（OANDA掲載）</a> ／ <a href="https://www.media-ir.com/news/?p=189817" target="_blank" rel="noopener">日本インタビュ新聞社「【明日の東京株式市場見通し】米ハイテク株高で５万９０００円台回復を探る、日銀植田総裁の発言が焦点」</a> ／ <a href="https://www.zaikei.co.jp/article/20261127/879481.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均大引け：前日比1211.95円高の58711.11円」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/11/27/163540" target="_blank" rel="noopener">外為どっとコム「来週の日経平均見通し（11/30～12/4）」</a> ／ <a href="https://fx.minkabu.jp/news/385647" target="_blank" rel="noopener">みんかぶFX「米株終値 ダウ平均５９１ドル高」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/" target="_blank" rel="noopener">OANDA「【ドル円・週間まとめ】159円台後半へ反発、160円を前に足踏み」</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">株式全体</span><h2>シカゴの先物は5万8970円。週末の産油国の会合は「据え置き・先送り」</h2><small>日本株・米国株の大きな流れ</small></div>
+
+<div class="item"><div class="num">1</div>
+<details open>
+<summary>シカゴの日経平均先物は金曜の終値より258円高い5万8970円。きょうは5万9000円台が焦点<span class="tag">日本株</span></summary>
+<div class="body">日本インタビュ新聞社によると、シカゴの日経平均先物（円建て・連載23）は <b>5万8970円</b> で、27日の日経平均の終値（5万8711円）を <b>258円</b> 上回りました。金曜の米国で半導体などのハイテク株が上げた流れを受け、きょうは半導体の製造装置やAI関連株を中心に買いが先に出るとの見方を示しています。円安は自動車・電機に、国内の利上げの見方は銀行・保険に追い風とされます。一方で最大の焦点は、<b>10時5分から</b>の植田日銀総裁の名古屋での講演で、12月の利上げにどこまで踏み込むかに注目が集まっています。
+<div class="memo">📈 <b>メモ</b>：海外の先物の値は、休みのあいだの空気を映す「前ぶれ」です。ただ、東京の取引が始まってから出るニュース（きょうなら総裁の講演）で、流れが変わることもあります。</div><br>
+<a href="https://www.media-ir.com/news/?p=189817" target="_blank" rel="noopener">出典: 日本インタビュ新聞社「【明日の東京株式市場見通し】米ハイテク株高で５万９０００円台回復を探る、日銀植田総裁の発言が焦点」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">2</div>
+<details>
+<summary>OPECプラスは1〜3月の生産の枠を据え置き。2027年の枠を決める「生産能力の見直し」は先送り<span class="tag">政策</span></summary>
+<div class="body">産油国のグループ「OPECプラス」は29日（日）の会合で、各国の生産能力の見直しを<b>3月末まで延ばす</b>ことを決めました。イラクが見直しの結果に異を唱えたためで、4月以降の生産の目標は <b>2027年6月の会合か、それより前</b>に決めるとしています（ロイター）。関係者によると、2027年1〜3月の生産の目標は据え置くことで一致しましたが、声明には2027年の国ごとの枠は示されませんでした。2022年に決めた <b>日量200万バレル</b> の減産は年末まで続けます（ザ・ナショナル）。第22号でお伝えした「据え置き」の報道どおりの形で、大きな驚きは無かったと言えます。
+<div class="memo">📈 <b>メモ</b>：原油の値段は、物価や金利の見方を通じて株と為替の両方に関わります。「決めない」という結論は、しばらく材料を持ち越すという意味でもあり、次の会合の日付も一緒に覚えておくと流れを追いやすくなります。</div><br>
+<a href="https://boereport.com/2026/11/29/opec-agrees-to-delay-oil-capacity-assessment/" target="_blank" rel="noopener">出典: ロイター「OPEC+ agrees to delay oil capacity assessment」（BOE Report掲載）</a> ／ <a href="https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/" target="_blank" rel="noopener">ザ・ナショナル「Opec+ set to hold output steady as capacity audit row delays 2027 quotas」</a>
+</div>
+</details>
+</div>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ドル円</span><h2>160円の手前で週明け。きょうは総裁の講演と、夜の「介入の実績」の公表</h2><small>円とドルを動かす材料</small></div>
+
+<div class="item"><div class="num">3</div>
+<details>
+<summary>週明け早朝のドル円は159円42銭〜60銭。金曜の引けとほぼ同じ水準<span class="tag">値動き</span></summary>
+<div class="body">共同通信によると、けさ6時のドル円は <b>159円42銭〜159円60銭</b> で、前日比 <b>9銭の円高</b> でした。金曜のNY市場は <b>159円55銭</b> 前後で終えており（OANDA）、週末をはさんでも大きな動きは出ていません。ユーロ円は174円33銭〜72銭で、前日比56銭の円安です。先週のドル円は株高と米国の金利の高止まりで159円台後半まで戻しましたが、<b>160円</b> が近く、介入（連載3）への警戒から上値は重いと伝えられています。
+<div class="memo">💱 <b>メモ</b>：週明けの早朝は取引する人が少なく、値の幅（買いと売りの差）が広がりやすい時間です。東京の取引が始まる9時ごろからの動きもあわせて見るのがコツです。</div><br>
+<a href="https://www.oanda.jp/lab-education/market_news/kn_2026113002000008/" target="_blank" rel="noopener">出典: 共同通信「為替相場 30日（日本時間 6時）」（OANDA掲載）</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/" target="_blank" rel="noopener">OANDA「【ドル円・週間まとめ】159円台後半へ反発、160円を前に足踏み」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">4</div>
+<details>
+<summary>10時5分から植田総裁が名古屋で講演、13時30分ごろ会見。19時には財務省が介入の実績を公表<span class="tag">日銀</span></summary>
+<div class="body">きょうの円の材料は2つです。1つは、<b>10時5分</b>からの植田日銀総裁の名古屋での経済界との懇談（講演）と、<b>13時30分ごろ</b>の記者会見。12月17・18日の会合の前に、総裁の考えを聞ける機会です。田村委員は26日に、中立金利（連載4）に向けて遅れずに利上げを進めるべきだとの考えを示していました（外為どっとコム）。OANDAによると、市場は12月の利上げを <b>74.7%</b> 織り込んでいます。もう1つは、<b>19時</b>ごろの財務省の「外国為替平衡操作の実施状況」（10/29〜11/26の介入の実績）の公表です。この期間に介入があったかどうかが、ここで確かめられます。
+<div class="memo">💱 <b>メモ</b>：介入の実績は、毎月の終わりにまとめて公表されます。「介入は無かった」と分かることも、「どこまで警戒すればよいか」を考える手がかりになります。</div><br>
+<a href="https://www.media-ir.com/news/?p=189817" target="_blank" rel="noopener">出典: 日本インタビュ新聞社「【明日の東京株式市場見通し】」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/11/29/070000" target="_blank" rel="noopener">外為どっとコム「来週のドル円相場はどうなる？11/30週のイベント予定」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/" target="_blank" rel="noopener">OANDA「【ドル円・週間まとめ】来週は植田総裁の発言と米雇用統計」</a>
+</div>
+</details>
+</div>
+
+<div class="chance">
+<div class="head">💡 円側の事情とドル側の事情</div>
+<div class="in"><b>円高の方向の材料</b>：きょうの植田総裁の講演で、12月の利上げの見方（織り込みは7割台）が強まる可能性。160円の手前での介入（連載3）への警戒。<br><b>円安の方向の材料</b>：FRBの12月の利上げがほぼ織り込まれ、米10年債利回りが4.9%台にあること。日米の金利の差が大きいままであること。株高で円を買う動き（安全資産・連載19）が巻き戻されたこと。</div>
+</div>
+<p class="src">出典：<a href="https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/" target="_blank" rel="noopener">OANDA「【ドル円・週間まとめ】」</a> ／ <a href="https://www.zaikei.co.jp/article/20261128/879560.html" target="_blank" rel="noopener">財経新聞（フィスコ）「為替週間見通し」</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">きょうと今週の予定</span><h2>きょうは日銀総裁、金曜は米雇用統計</h2><small>時刻は日本時間</small></div>
+<ul class="yotei">
+<li><span class="t">11/30（月）8:50</span>日本 10月の鉱工業生産（予想 前月比+2.1%）・商業動態統計（小売業販売額）</li>
+<li><span class="t">11/30（月）10:05</span><span class="hot">植田日銀総裁が名古屋で講演（13:30ごろ記者会見）</span></li>
+<li><span class="t">11/30（月）</span>中国 11月の製造業・非製造業PMI（政府発表）／日本 2年債の入札</li>
+<li><span class="t">11/30（月）19:00</span><span class="hot">財務省 介入の実績（10/29〜11/26）の公表</span></li>
+<li><span class="t">11/30（月）23:45</span>米国 11月のシカゴ購買部協会景気指数（予想55.0）</li>
+<li><span class="t">12/1（火）8:30</span>日本 10月の失業率（予想2.4%）・有効求人倍率</li>
+<li><span class="t">12/1（火）</span>日本 7〜9月期の法人企業統計／エヌビディアのフアンCEOが米下院で非公開の聞き取り（12/2まで・米国時間）</li>
+<li><span class="t">12/2（水）0:00</span>米国 11月のISM製造業景況指数（予想55.0）・10月の求人件数（JOLTS）</li>
+<li><span class="t">12/2（水）22:15</span>米国 11月のADP雇用統計（予想+8万人）</li>
+<li><span class="t">12/3（木）</span>フアンCEOが米上院銀行委員会の公聴会で証言（米国時間）／日本 10年債の入札</li>
+<li><span class="t">12/4（金）0:00</span>米国 11月のISM非製造業景況指数（予想54.5）</li>
+<li><span class="t">12/4（金）22:30</span><span class="hot">米国 11月の雇用統計（予想 +9万人・失業率4.1%）</span></li>
+<li><span class="t">12/5（土）0:00</span>米国 ミシガン大学の消費者信頼感（12月速報・予想52.5）</li>
+<li><span class="t">その先</span>FOMCの結果発表 12/10（木）4:00／日銀会合 12月17・18日／OPECプラスの次の閣僚会合 2027年6月</li>
+</ul>
+<p class="src">※日時は変更されることがあります。時刻の書いていない物は、出典に時刻がありません。予想はOANDA・フィスコによるものです（第22号と同じ出典）。出典：<a href="https://www.media-ir.com/news/?p=189817" target="_blank" rel="noopener">日本インタビュ新聞社「【明日の東京株式市場見通し】」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/11/29/070000" target="_blank" rel="noopener">外為どっとコム「来週のドル円相場はどうなる？11/30週のイベント予定」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/" target="_blank" rel="noopener">OANDA「【ドル円・週間まとめ】来週は植田総裁の発言と米雇用統計（11/30〜12/4）」</a> ／ <a href="https://www.zaikei.co.jp/article/20261128/879571.html" target="_blank" rel="noopener">財経新聞（フィスコ）「来週の相場で注目すべき3つのポイント」</a></p>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ひとこと用語</span><h2>連載23 <em>先物（さきもの）</em></h2><small>株と為替の基礎を1日1つ</small></div>
+<div class="item"><div class="num">23</div>
+<details>
+<summary>「将来のある日に、いま決めた値段で売り買いする」約束の取引<span class="tag-gold">用語</span></summary>
+<div class="body">先物は、いま値段を決めておき、決まった日に受け渡しをする約束の取引です。日経平均の先物は大阪のほか、米国のシカゴでも取引されていて、東京が休んでいる夜や週末明けの前にも値がつきます。そのため「シカゴの先物が○円」という数字は、次の東京の取引の手がかりとしてよく使われます。たとえるなら、秋に収穫するお米の値段を春のうちに決めておく約束のようなもので、みんながその約束にいくらを付けているかを見ると、先の見通しの空気がわかります。</div>
+</details>
+</div>
+</section>
+
+<div class="pull">
+週末をはさんでも、数字は金曜とほとんど同じところで止まっています。きょうはまず10時5分、総裁の言葉の「強さ」に耳をすませる一日です。
+<small>— 株とドル円デイリー情報</small>
+</div>
+
+<footer>
+<div class="brand">📈 株とドル円デイリー情報</div>
+※公開されているWebの情報を自動で集めて要約したものです。特定の売買をすすめるものではありません。<br>
+数値は出典の時点のもので、遅れや誤りがあることがあります。投資の判断はご自身でお願いします。<br>
+FXはレバレッジにより大きな損失が出るおそれがあります。<br>
+生成: 2026-11-30
+</footer>
+</div>
+<div class="bn"><a href="./">📚 バックナンバー一覧へ戻る</a></div>
+</body>
+</html>
