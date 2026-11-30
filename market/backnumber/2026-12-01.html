@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>株とドル円デイリー情報 ｜ 2026年12月1日（火） 第24号</title>
+<style>
+ :root{
+ --ink:#1e2a2a;
+ --accent:#0f4c5c;
+ --accent-soft:#3d7d8f;
+ --cream:#edf3f4;
+ --paper:#ffffff;
+ --gold:#b8923c;
+ --up:#c0392b;
+ --down:#2471a3;
+ }
+ *{box-sizing:border-box;margin:0;padding:0;}
+ body{font-family:'メイリオ',Meiryo,'Hiragino Kaku Gothic ProN',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;}
+ header{background:linear-gradient(135deg,#082f3a,#0f4c5c 55%,#3d7d8f);color:#fff;padding:30px 20px 26px;text-align:center;position:relative;overflow:hidden;}
+ header::after{content:"📈";position:absolute;right:16px;bottom:-6px;font-size:3.4rem;opacity:.18;}
+ header .kicker{font-size:.72rem;letter-spacing:.28em;opacity:.85;}
+ header h1{font-size:1.6rem;letter-spacing:.05em;margin:6px 0 4px;}
+ header p{font-size:.83rem;opacity:.92;}
+ .wrap{max-width:840px;margin:0 auto;padding:0;}
+ section{padding:26px 16px 10px;}
+ section.paper{background:var(--paper);}
+ section.cream{background:var(--cream);}
+ .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.74rem;font-weight:bold;letter-spacing:.12em;padding:5px 14px;border-radius:4px 4px 4px 0;box-shadow:0 2px 5px rgba(15,76,92,.25);white-space:nowrap;}
+ .cat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:8px 0 16px;}
+ .cat h2{font-size:1.12rem;color:var(--ink);font-weight:bold;}
+ .cat h2 em{color:var(--accent);font-style:normal;}
+ .cat small{color:#7d9599;font-size:.74rem;font-weight:normal;}
+ .item{position:relative;background:#fff;border:1px solid #d5e2e5;border-radius:10px;margin-bottom:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .cream .item{background:#fafdfd;}
+ .num{position:absolute;left:8px;top:2px;font-size:2.6rem;font-weight:900;color:var(--accent);opacity:.11;line-height:1;pointer-events:none;}
+ summary{cursor:pointer;padding:14px 44px 14px 54px;font-weight:bold;font-size:.98rem;list-style:none;position:relative;color:var(--ink);}
+ summary::-webkit-details-marker{display:none;}
+ summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--accent-soft);font-weight:bold;font-size:1.1rem;}
+ details[open] summary::after{content:"－";}
+ summary:hover{background:#f0f7f8;}
+ .body{padding:6px 18px 18px 54px;font-size:.91rem;color:#39494c;border-top:1px dashed #dbe7e9;}
+ .body a{color:var(--accent);word-break:break-all;}
+ b{color:var(--accent);}
+ .memo{display:block;background:#eef5f6;border-left:4px solid var(--accent-soft);border-radius:0 6px 6px 0;padding:8px 12px;margin-top:12px;font-size:.86rem;color:#0f4c5c;}
+ .memo b{color:#082f3a;}
+ .tag{display:inline-block;background:#e5eff1;color:var(--accent);border:1px solid #a9c8cf;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-warn{display:inline-block;background:#fdeede;color:#c05a1a;border:1px solid #f0c496;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-gold{display:inline-block;background:#f7efd7;color:#8a6a12;border:1px solid var(--gold);border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .nums{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5e2e5;font-size:.9rem;}
+ .nums th,.nums td{padding:9px 10px;border-bottom:1px solid #e3ecee;text-align:left;vertical-align:top;}
+ .nums th{background:#f0f7f8;color:var(--accent);font-size:.76rem;letter-spacing:.06em;font-weight:bold;}
+ .nums td.v{font-weight:bold;white-space:nowrap;}
+ .nums .up{color:var(--up);font-weight:bold;white-space:nowrap;}
+ .nums .down{color:var(--down);font-weight:bold;white-space:nowrap;}
+ .nums .flat{color:#7d9599;white-space:nowrap;}
+ .nums small{color:#7d9599;font-size:.72rem;font-weight:normal;}
+ .src{font-size:.74rem;color:#7d9599;margin:8px 2px 4px;}
+ .src a{color:var(--accent-soft);word-break:break-all;}
+ .chance{border:1px solid #d9e0c0;border-radius:10px;margin:6px 0 10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .chance .head{background:var(--accent);color:#fff;font-weight:bold;font-size:.86rem;letter-spacing:.06em;padding:8px 16px;}
+ .chance .in{background:#fffdf6;padding:12px 16px;font-size:.9rem;color:#4a4326;}
+ .chance .in b{color:#8a6a12;}
+ .yotei{list-style:none;background:#fff;border:1px solid #d5e2e5;border-radius:10px;padding:6px 14px;}
+ .yotei li{padding:8px 0;border-bottom:1px dashed #dbe7e9;font-size:.9rem;}
+ .yotei li:last-child{border-bottom:none;}
+ .yotei .t{display:inline-block;min-width:8.5em;color:var(--accent);font-weight:bold;}
+ .yotei .hot{color:#c05a1a;font-weight:bold;}
+ .pull{position:relative;max-width:680px;margin:22px 16px 4px;padding:18px 22px;border:1px solid #c3d8dc;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;background:#fff;font-size:1rem;color:var(--ink);}
+ @media (min-width:720px){.pull{margin:22px auto 4px;}}
+ .pull small{display:block;text-align:right;margin-top:8px;color:#7d9599;font-size:.78rem;font-weight:normal;}
+ footer{background:#082f3a;color:#d3e2e6;text-align:center;font-size:.76rem;padding:20px 16px 26px;margin-top:14px;}
+ footer .brand{font-weight:bold;letter-spacing:.14em;color:#fff;font-size:.9rem;margin-bottom:4px;}
+ .bn{text-align:center;padding:16px;background:#edf3f4;}
+ .bn a{color:#0f4c5c;font-weight:bold;text-decoration:none;border:1px solid #a9c8cf;background:#e5eff1;border-radius:6px;padding:8px 18px;display:inline-block;}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">MARKET DAILY ｜ 株式・ドル円</div>
+ <h1>📈 株とドル円デイリー情報</h1>
+ <p>2026年12月1日（火） ｜ 第24号 ｜ 株式市場の全体とドル円の重要ニュース</p>
+</header>
+<div class="wrap">
+
+<section class="paper">
+<div class="cat"><span class="badge">けさの数字</span><h2>日経平均は6万円台を回復。植田総裁は12月の利上げに含み、ドル円は159円台後半で落ち着く</h2><small>12/1 6:20 時点</small></div>
+<table class="nums">
+<tr><th>指標</th><th>値</th><th>前日比</th></tr>
+<tr><td>日経平均<br><small>11/30（月）終値</small></td><td class="v">60,070.75</td><td class="up">+1,359.64（+2.32%）</td></tr>
+<tr><td>TOPIX<br><small>11/30（月）終値</small></td><td class="v">3,878.66</td><td class="up">+63.46（+1.66%）</td></tr>
+<tr><td>NYダウ<br><small>11/30（月）終値・米国時間</small></td><td class="v">確認中</td><td class="up">小幅に上昇<br><small>5日続伸</small></td></tr>
+<tr><td>S&amp;P500<br><small>11/30（月）終値・米国時間</small></td><td class="v">確認中</td><td class="up">上昇<br><small>2日続伸</small></td></tr>
+<tr><td>ナスダック総合<br><small>11/30（月）終値・米国時間</small></td><td class="v">確認中</td><td class="up">1%を超える上昇</td></tr>
+<tr><td>ドル円<br><small>12/1（火）6:00 時点</small></td><td class="v">159.59〜159.60円</td><td class="up">+0.03円<br><small>前日比・共同通信</small></td></tr>
+<tr><td>米10年債利回り<br><small>11/30（月）・米国時間</small></td><td class="v">4.92〜4.93%前後</td><td>ほぼ横ばい</td></tr>
+</table>
+<p class="src">※米国株の終値は、発行の時点で出典どうしの数字がそろわなかったため（引け直後の速報値と確定値で差がある）、値は「確認中」とし、方向だけを載せています。ロイターは3指数そろっての上昇、CNBCは「ナスダックは1%超の上昇」と伝えています。ドル円は共同通信の6時の値で、前日15時の東京（ロイター 159円47〜51銭）とほぼ同じ水準です。米10年債はヤフー・ファイナンス（4.923%）とみんかぶ（米国時間14時23分に4.934%）によるおおよその値です。日経平均・TOPIXは株探と日本インタビュ新聞社、日経平均は財経新聞（フィスコ）でも一致しています。出典：<a href="https://www.oanda.jp/lab-education/market_news/kn_2026120102000014/" target="_blank" rel="noopener">共同通信「為替相場 1日（日本時間 6時）」（OANDA掲載）</a> ／ <a href="https://s.kabutan.jp/news/n202611301090/" target="_blank" rel="noopener">株探「日経平均 大引け｜3連騰、AI・半導体関連株が買われ6万円台回復（11月30日）」</a> ／ <a href="https://www.media-ir.com/news/?p=189911" target="_blank" rel="noopener">日本インタビュ新聞社「【株式市場】大引け、日経平均は１３５９円高と大幅に３日続伸、６万円台回復」</a> ／ <a href="https://www.zaikei.co.jp/article/20261130/879773.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均は大幅続伸、AI・半導体株高で6万円台回復」</a> ／ <a href="https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/" target="_blank" rel="noopener">ロイター「Wall Street Ends Up, Led by Rebounding Alphabet, Other AI Stocks」（GV Wire掲載）</a> ／ <a href="https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC「Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses」</a> ／ <a href="https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html" target="_blank" rel="noopener">ヤフー・ファイナンス「Stock market today（11月30日）」</a> ／ <a href="https://fx.minkabu.jp/news/385793" target="_blank" rel="noopener">みんかぶFX「ＮＹ各市場 ４時台 ダウ平均は１４０ドル高 ナスダックは１．３％の大幅高」</a> ／ <a href="https://www.newsweekjapan.jp/articles/-/341720" target="_blank" rel="noopener">ロイター「午後3時のドルは159円半ばで膠着、日銀総裁発言は想定内 株高で底堅さも」（ニューズウィーク日本版掲載）</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">株式全体</span><h2>AI・半導体株の買い戻しが続き、東京は6万円台、米国もハイテク中心に上昇</h2><small>日本株・米国株の大きな流れ</small></div>
+
+<div class="item"><div class="num">1</div>
+<details open>
+<summary>日経平均は1,359円高の6万70円。3日続伸で、11月13日以来の6万円台<span class="tag">日本株</span></summary>
+<div class="body">30日の日経平均は <b>1,359円64銭高の6万70円75銭</b> で終え、3日続けて上がりました。13日以来の6万円台です（日本インタビュ新聞社）。金曜の米国で半導体株の指数（SOX）が4.7％上がった流れを受け、AI・半導体関連の買い戻しが続きました（株探）。値がさ株のアドバンテストと東京エレクトロンの2銘柄だけで、日経平均を <b>約598円</b> 押し上げています（財経新聞）。午前は植田総裁の講演を受けて12月の利上げへの警戒が強まり、いったん伸び悩みましたが、午後に上げ幅を広げました（財経新聞）。一方で、東証プライムでは値上がりした銘柄（731）より値下がりした銘柄（776）の方が多く、上げは一部の大型株に偏りました（株探）。TOPIXの上げ（+1.66%）が日経平均（+2.32%）より小さいのはそのためです。
+<div class="memo">📈 <b>メモ</b>：日経平均は値段の高い株の影響を強く受けます（寄与度・連載10）。TOPIXや値上がり・値下がりの銘柄数をあわせて見ると、「相場全体が強いのか、一部の株が引っぱったのか」が分かります。</div><br>
+<a href="https://s.kabutan.jp/news/n202611301090/" target="_blank" rel="noopener">出典: 株探「日経平均 大引け｜3連騰、AI・半導体関連株が買われ6万円台回復（11月30日）」</a> ／ <a href="https://www.zaikei.co.jp/article/20261130/879775.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均寄与度ランキング（大引け）」</a> ／ <a href="https://www.zaikei.co.jp/article/20261130/879773.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均は大幅続伸、AI・半導体株高で6万円台回復」</a> ／ <a href="https://www.media-ir.com/news/?p=189911" target="_blank" rel="noopener">日本インタビュ新聞社「【株式市場】大引け」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">2</div>
+<details>
+<summary>米国株は3指数そろって上昇。AI株の戻りが続くが、11月の月間ではS&amp;P500が約3%安、ナスダックは4%近い下げ<span class="tag">米国株</span></summary>
+<div class="body">ロイターによると、30日の米国株はアルファベットが大きく上げるなど、AI関連株が最近の売りからの戻りを続け、3指数そろって上昇しました。S&amp;P500は2日続けての上昇、ナスダックは1%を超える上げ（CNBC）。半導体株の指数も、ブロードコムなどに引っぱられて上がりました。エヌビディアは、フアンCEOの議会での聞き取り（1日・非公開）と公聴会での証言（3日）を前に、上げ下げの荒い動きでした。11月に上場したアンソロピックは100ドル台を回復しています（ロイター・株探）。ただ月間で見ると、11月はS&amp;P500が <b>約3%安</b>（3月以来の大きな下げ）、ナスダックは <b>4%近い下げ</b> で、2か月続けての月間マイナスになりました（ロイター・CNBC）。
+<div class="memo">📈 <b>メモ</b>：先週からの戻りは大きいものの、月の初めからの下げをまだ取り戻しきれていない、という位置です。今週は金曜の雇用統計（連載22）が大きな山になります。</div><br>
+<a href="https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/" target="_blank" rel="noopener">出典: ロイター「Wall Street Ends Up, Led by Rebounding Alphabet, Other AI Stocks」（GV Wire掲載）</a> ／ <a href="https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC「Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses」</a> ／ <a href="https://s.kabutan.jp/news/n202612010012/" target="_blank" rel="noopener">株探「ダウ平均は５日続伸 ナスダックも上昇 アンソロピックが上げをけん引＝米国株序盤」</a>
+</div>
+</details>
+</div>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ドル円</span><h2>総裁の講演は「想定内」。介入の実績は3か月続けてゼロ</h2><small>円とドルを動かす材料</small></div>
+
+<div class="item"><div class="num">3</div>
+<details>
+<summary>植田総裁「次回を含め毎回の会合で適切に判断」。12月の利上げに含みを残す<span class="tag">日銀</span></summary>
+<div class="body">植田日銀総裁は30日、名古屋での講演で、<b>「次回を含め」</b> 毎回の会合で経済・物価・金融の情勢を分析し、適切に政策を判断していくと述べました（ロイター・ブルームバーグ）。共同通信は、総裁が物価の上昇について「警戒を怠れない」との考えを示したと伝えています。午後の会見では、「次回を含め」という言い方について「特別なことを意味して使ったということではない」とも話しました。ロイターは、サプライズは無いものの、12月の利上げの見方を否定するものでもなかったとまとめています。ドル円は朝方に一時 <b>159円66銭</b> と10日ぶりの高さを付けたあと、15時には159円47〜51銭とやや下げ、けさ6時は <b>159円59〜60銭</b>（共同通信）と、前日とほぼ同じ水準です。
+<div class="memo">💱 <b>メモ</b>：会合の直前の総裁の言葉は、市場に心の準備をさせる「地ならし」（きょうの用語）と受け止められることがあります。12月17・18日の会合までに、ほかの委員の発言も手がかりになります。</div><br>
+<a href="https://www.newsweekjapan.jp/articles/-/341720" target="_blank" rel="noopener">出典: ロイター「午後3時のドルは159円半ばで膠着、日銀総裁発言は想定内 株高で底堅さも」（ニューズウィーク日本版掲載）</a> ／ <a href="https://www.bloomberg.com/jp/news/articles/2026-11-30/TP5H7CKJH6V400" target="_blank" rel="noopener">ブルームバーグ「植田日銀総裁、12月の利上げも示唆『次回含め毎回会合で適切に判断』」</a> ／ <a href="https://373news.com/news/national/detail/2026113001000485" target="_blank" rel="noopener">共同通信「日銀総裁、１２月の利上げに含み 物価上昇『警戒怠れない』」（南日本新聞掲載）</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026120102000014/" target="_blank" rel="noopener">共同通信「為替相場 1日（日本時間 6時）」（OANDA掲載）</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">4</div>
+<details>
+<summary>10月29日〜11月26日の介入額はゼロ。3か月続けて介入なし<span class="tag">財務省</span></summary>
+<div class="body">財務省が30日に公表した「外国為替平衡操作の実施状況」によると、10月29日から11月26日までの介入（連載3）の額は <b>ゼロ</b> で、介入が無かった月は <b>3か月続けて</b> となりました（DZHフィナンシャルリサーチ）。ドル円は160円の手前で足踏みが続いており、実際の介入は無くても、160円に近づくと警戒から上値が重くなる場面が続いています。米国側では、金融市場が来週のFOMCでの <b>0.25%の利上げ</b> を完全に織り込んでいると伝えられ（ロイター）、日米の金利の差は大きいままです。
+<div class="memo">💱 <b>メモ</b>：介入の実績は1か月分をまとめて公表されるため、「実際にあったかどうか」が分かるのは後からです。日々の値動きでは、財務省の幹部の発言（口先介入・連載6）にも注意が向きます。</div><br>
+<a href="https://myforex.com/ja/news/dzh261130118.html" target="_blank" rel="noopener">出典: DZHフィナンシャルリサーチ「【指標】10月29日－11月26日の介入額ゼロ 3カ月連続」（MyForex掲載）</a> ／ <a href="https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/" target="_blank" rel="noopener">ロイター「Wall Street Ends Up, Led by Rebounding Alphabet, Other AI Stocks」（GV Wire掲載）</a>
+</div>
+</details>
+</div>
+
+<div class="chance">
+<div class="head">💡 円側の事情とドル側の事情</div>
+<div class="in"><b>円高の方向の材料</b>：植田総裁が12月の利上げに含みを残したこと。物価への「警戒を怠れない」との言葉。160円の手前での介入（連載3）への警戒。<br><b>円安の方向の材料</b>：FRBの12月の利上げが完全に織り込まれ、米10年債利回りが4.9%台にあること。介入が3か月続けて無いこと。株高で円を買う動き（安全資産・連載19）が出にくいこと。</div>
+</div>
+<p class="src">出典：<a href="https://www.newsweekjapan.jp/articles/-/341720" target="_blank" rel="noopener">ロイター「午後3時のドルは159円半ばで膠着」</a> ／ <a href="https://myforex.com/ja/news/dzh261130118.html" target="_blank" rel="noopener">DZHフィナンシャルリサーチ「10月29日－11月26日の介入額ゼロ」</a> ／ <a href="https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/" target="_blank" rel="noopener">ロイター（GV Wire掲載）</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">きょうと今週の予定</span><h2>あすの未明にISM製造業、金曜は米雇用統計</h2><small>時刻は日本時間</small></div>
+<ul class="yotei">
+<li><span class="t">12/1（火）8:30</span>日本 10月の失業率（予想2.4%）・有効求人倍率</li>
+<li><span class="t">12/1（火）8:50</span>日本 7〜9月期の法人企業統計</li>
+<li><span class="t">12/1（火）</span>エヌビディアのフアンCEOが米議会で非公開の聞き取り（米国時間）</li>
+<li><span class="t">12/2（水）0:00</span><span class="hot">米国 11月のISM製造業景況指数（予想55.0）・10月の求人件数（JOLTS）</span></li>
+<li><span class="t">12/2（水）22:15</span>米国 11月のADP雇用統計（予想+8万人）</li>
+<li><span class="t">12/3（木）</span>フアンCEOが米上院銀行委員会の公聴会で証言（米国時間）／日本 10年債の入札</li>
+<li><span class="t">12/4（金）0:00</span>米国 11月のISM非製造業景況指数（予想54.5）</li>
+<li><span class="t">12/4（金）22:30</span><span class="hot">米国 11月の雇用統計（予想 +9万人前後・失業率4.1%）</span></li>
+<li><span class="t">12/5（土）0:00</span>米国 ミシガン大学の消費者信頼感（12月速報・予想52.5）</li>
+<li><span class="t">今週</span>米国でマーベル・セールスフォース・オクタが決算</li>
+<li><span class="t">その先</span>FOMCの結果発表 12/10（木）4:00／日銀会合 12月17・18日</li>
+</ul>
+<p class="src">※日時は変更されることがあります。時刻の書いていない物は、出典に時刻がありません。予想はOANDA・フィスコ・株探によるものです（第23号と同じ出典に株探を加えています）。出典：<a href="https://www.gaitame.com/media/entry/2026/11/29/070000" target="_blank" rel="noopener">外為どっとコム「来週のドル円相場はどうなる？11/30週のイベント予定」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/" target="_blank" rel="noopener">OANDA「【ドル円・週間まとめ】来週は植田総裁の発言と米雇用統計（11/30〜12/4）」</a> ／ <a href="https://www.zaikei.co.jp/article/20261128/879571.html" target="_blank" rel="noopener">財経新聞（フィスコ）「来週の相場で注目すべき3つのポイント」</a> ／ <a href="https://s.kabutan.jp/news/n202612010012/" target="_blank" rel="noopener">株探「ダウ平均は５日続伸 ナスダックも上昇＝米国株序盤」</a> ／ <a href="https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/" target="_blank" rel="noopener">ロイター（GV Wire掲載）</a></p>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ひとこと用語</span><h2>連載24 <em>地ならし（じならし）</em></h2><small>株と為替の基礎を1日1つ</small></div>
+<div class="item"><div class="num">24</div>
+<details>
+<summary>大きな決定の前に、言葉で市場に「心の準備」をさせること<span class="tag-gold">用語</span></summary>
+<div class="body">中央銀行は、利上げなどの大きな決定を突然行うと、株や為替が急に大きく動いてしまうおそれがあります。そこで会合の前に、総裁や委員の講演・会見で「次の会合も判断の対象」といった言葉を少しずつ出して、市場が前もって織り込めるようにすることがあります。これを「地ならし」と呼びます。家を建てる前に土地を平らにならしておくように、決定の日の揺れを小さくする工夫です。ただし、受け取る側が「地ならしだ」と思っても、当の本人がそれを否定することもあり（きのうの総裁の会見のように）、言葉の強さを読み比べることが大切です。</div>
+</details>
+</div>
+</section>
+
+<div class="pull">
+東京は6万円台に戻り、ドル円は159円台後半で静かな朝です。総裁の言葉は「想定内」。今週の山は、あすの未明のISMと金曜の雇用統計です。
+<small>— 株とドル円デイリー情報</small>
+</div>
+
+<footer>
+<div class="brand">📈 株とドル円デイリー情報</div>
+※公開されているWebの情報を自動で集めて要約したものです。特定の売買をすすめるものではありません。<br>
+数値は出典の時点のもので、遅れや誤りがあることがあります。投資の判断はご自身でお願いします。<br>
+FXはレバレッジにより大きな損失が出るおそれがあります。<br>
+生成: 2026-12-01
+</footer>
+</div>
+<div class="bn"><a href="./">📚 バックナンバー一覧へ戻る</a></div>
+</body>
+</html>
