@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>株とドル円デイリー情報 ｜ 2026年12月8日（火） 第31号</title>
+<style>
+ :root{
+ --ink:#1e2a2a;
+ --accent:#0f4c5c;
+ --accent-soft:#3d7d8f;
+ --cream:#edf3f4;
+ --paper:#ffffff;
+ --gold:#b8923c;
+ --up:#c0392b;
+ --down:#2471a3;
+ }
+ *{box-sizing:border-box;margin:0;padding:0;}
+ body{font-family:'メイリオ',Meiryo,'Hiragino Kaku Gothic ProN',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;}
+ header{background:linear-gradient(135deg,#082f3a,#0f4c5c 55%,#3d7d8f);color:#fff;padding:30px 20px 26px;text-align:center;position:relative;overflow:hidden;}
+ header::after{content:"📈";position:absolute;right:16px;bottom:-6px;font-size:3.4rem;opacity:.18;}
+ header .kicker{font-size:.72rem;letter-spacing:.28em;opacity:.85;}
+ header h1{font-size:1.6rem;letter-spacing:.05em;margin:6px 0 4px;}
+ header p{font-size:.83rem;opacity:.92;}
+ .wrap{max-width:840px;margin:0 auto;padding:0;}
+ section{padding:26px 16px 10px;}
+ section.paper{background:var(--paper);}
+ section.cream{background:var(--cream);}
+ .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.74rem;font-weight:bold;letter-spacing:.12em;padding:5px 14px;border-radius:4px 4px 4px 0;box-shadow:0 2px 5px rgba(15,76,92,.25);white-space:nowrap;}
+ .cat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:8px 0 16px;}
+ .cat h2{font-size:1.12rem;color:var(--ink);font-weight:bold;}
+ .cat h2 em{color:var(--accent);font-style:normal;}
+ .cat small{color:#7d9599;font-size:.74rem;font-weight:normal;}
+ .item{position:relative;background:#fff;border:1px solid #d5e2e5;border-radius:10px;margin-bottom:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .cream .item{background:#fafdfd;}
+ .num{position:absolute;left:8px;top:2px;font-size:2.6rem;font-weight:900;color:var(--accent);opacity:.11;line-height:1;pointer-events:none;}
+ summary{cursor:pointer;padding:14px 44px 14px 54px;font-weight:bold;font-size:.98rem;list-style:none;position:relative;color:var(--ink);}
+ summary::-webkit-details-marker{display:none;}
+ summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--accent-soft);font-weight:bold;font-size:1.1rem;}
+ details[open] summary::after{content:"－";}
+ summary:hover{background:#f0f7f8;}
+ .body{padding:6px 18px 18px 54px;font-size:.91rem;color:#39494c;border-top:1px dashed #dbe7e9;}
+ .body a{color:var(--accent);word-break:break-all;}
+ b{color:var(--accent);}
+ .memo{display:block;background:#eef5f6;border-left:4px solid var(--accent-soft);border-radius:0 6px 6px 0;padding:8px 12px;margin-top:12px;font-size:.86rem;color:#0f4c5c;}
+ .memo b{color:#082f3a;}
+ .tag{display:inline-block;background:#e5eff1;color:var(--accent);border:1px solid #a9c8cf;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-warn{display:inline-block;background:#fdeede;color:#c05a1a;border:1px solid #f0c496;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-gold{display:inline-block;background:#f7efd7;color:#8a6a12;border:1px solid var(--gold);border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .nums{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5e2e5;font-size:.9rem;}
+ .nums th,.nums td{padding:9px 10px;border-bottom:1px solid #e3ecee;text-align:left;vertical-align:top;}
+ .nums th{background:#f0f7f8;color:var(--accent);font-size:.76rem;letter-spacing:.06em;font-weight:bold;}
+ .nums td.v{font-weight:bold;white-space:nowrap;}
+ .nums .up{color:var(--up);font-weight:bold;white-space:nowrap;}
+ .nums .down{color:var(--down);font-weight:bold;white-space:nowrap;}
+ .nums .flat{color:#7d9599;white-space:nowrap;}
+ .nums small{color:#7d9599;font-size:.72rem;font-weight:normal;}
+ .src{font-size:.74rem;color:#7d9599;margin:8px 2px 4px;}
+ .src a{color:var(--accent-soft);word-break:break-all;}
+ .chance{border:1px solid #d9e0c0;border-radius:10px;margin:6px 0 10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .chance .head{background:var(--accent);color:#fff;font-weight:bold;font-size:.86rem;letter-spacing:.06em;padding:8px 16px;}
+ .chance .in{background:#fffdf6;padding:12px 16px;font-size:.9rem;color:#4a4326;}
+ .chance .in b{color:#8a6a12;}
+ .yotei{list-style:none;background:#fff;border:1px solid #d5e2e5;border-radius:10px;padding:6px 14px;}
+ .yotei li{padding:8px 0;border-bottom:1px dashed #dbe7e9;font-size:.9rem;}
+ .yotei li:last-child{border-bottom:none;}
+ .yotei .t{display:inline-block;min-width:8.5em;color:var(--accent);font-weight:bold;}
+ .yotei .hot{color:#c05a1a;font-weight:bold;}
+ .pull{position:relative;max-width:680px;margin:22px 16px 4px;padding:18px 22px;border:1px solid #c3d8dc;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;background:#fff;font-size:1rem;color:var(--ink);}
+ @media (min-width:720px){.pull{margin:22px auto 4px;}}
+ .pull small{display:block;text-align:right;margin-top:8px;color:#7d9599;font-size:.78rem;font-weight:normal;}
+ footer{background:#082f3a;color:#d3e2e6;text-align:center;font-size:.76rem;padding:20px 16px 26px;margin-top:14px;}
+ footer .brand{font-weight:bold;letter-spacing:.14em;color:#fff;font-size:.9rem;margin-bottom:4px;}
+ .bn{text-align:center;padding:16px;background:#edf3f4;}
+ .bn a{color:#0f4c5c;font-weight:bold;text-decoration:none;border:1px solid #a9c8cf;background:#e5eff1;border-radius:6px;padding:8px 18px;display:inline-block;}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">MARKET DAILY ｜ 株式・ドル円</div>
+ <h1>📈 株とドル円デイリー情報</h1>
+ <p>2026年12月8日（火） ｜ 第31号 ｜ 株式市場の全体とドル円の重要ニュース</p>
+</header>
+<div class="wrap">
+
+<section class="paper">
+<div class="cat"><span class="badge">けさの数字</span><h2>半導体株がまた売られ、日米とも株安。ドル円は160円30銭台へ少し円高</h2><small>12/8 早朝 時点</small></div>
+<table class="nums">
+<tr><th>指標</th><th>値</th><th>前日比</th></tr>
+<tr><td>日経平均<br><small>12/7（月）終値</small></td><td class="v">59,623.36</td><td class="down">−321.37（−0.54%）</td></tr>
+<tr><td>TOPIX<br><small>12/7（月）終値</small></td><td class="v">3,892.88</td><td class="down">−23.49（−0.60%）</td></tr>
+<tr><td>NYダウ<br><small>12/7（月）終値・米国時間</small></td><td class="v">50,420.85</td><td class="down">約−340（−0.67%）</td></tr>
+<tr><td>S&amp;P500<br><small>12/7（月）終値・米国時間</small></td><td class="v">7,222.57</td><td class="down">−74.50（−1.02%）</td></tr>
+<tr><td>ナスダック総合<br><small>12/7（月）終値・米国時間</small></td><td class="v">23,826.04</td><td class="down">−360.74（−1.49%）</td></tr>
+<tr><td>ドル円<br><small>12/7（月）NYの終値（日本時間 8日早朝）</small></td><td class="v">160.34円</td><td class="down">−0.38円（円高）<br><small>金曜のNYの終値 160.72円との差</small></td></tr>
+<tr><td>米10年債利回り<br><small>12/7（月）午後・米国時間</small></td><td class="v">5.00〜5.02%</td><td class="flat">ほぼ横ばい<br><small>金曜 5.016%</small></td></tr>
+</table>
+<p class="src">※日経平均・TOPIXは財経新聞（フィスコ）とメディアIRで一致。米国株はナスダック総合とS&amp;P500が複数の米国の市場まとめ（Investrade・JBizNewsほか）でほぼ一致し、NYダウは配信元によって終値が数十セント違う（50,420.61〜50,421.05）ため、下げ幅は「約340ドル」としました。ドル円の終値 160.34円はフィスコとみんかぶで一致。共同通信の「8日（日本時間）」の為替相場は160円36銭〜37銭でした。米10年債利回りは、みんかぶのNY時間13時の5.004%（−0.006）と、Investradeの引けの5.02%（変化0.00）で、ほぼ動いていません。出典：<a href="https://www.zaikei.co.jp/article/20261207/880943.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均大引け：前週末比321.37円安の59623.36円」</a> ／ <a href="https://www.media-ir.com/news/?p=190640" target="_blank" rel="noopener">メディアIR「【株式市場】大引け、日経平均は３２１円安と続落、朝高一転６万円割れ、半導体株が重荷」</a> ／ <a href="https://investrade.com/market-review-december-07-2026/" target="_blank" rel="noopener">Investrade「Market Review: December 07, 2026」</a> ／ <a href="https://jbiznews.com/stocks-fall-as-nvidia-tesla-lead-declines-before-fed-decision/" target="_blank" rel="noopener">JBizNews「Stocks Fall as Nvidia, Tesla Lead Declines Before Fed Decision」</a> ／ <a href="https://fx.minkabu.jp/news/386446" target="_blank" rel="noopener">みんかぶFX「ＮＹ各市場 ３時台 ダウ平均は３９９ドル安」</a> ／ <a href="https://www.zaikei.co.jp/article/20261208/880992.html" target="_blank" rel="noopener">財経新聞（フィスコ）「12月7日のNY為替・原油概況（訂正）」</a> ／ <a href="https://fx.minkabu.jp/news/386442" target="_blank" rel="noopener">みんかぶFX「ドル円、相場の潮目に変化の兆しが見え始めているとの指摘＝ＮＹ為替」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026120802000017/" target="_blank" rel="noopener">共同通信「為替相場 ８日（日本時間）」（OANDA掲載）</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">株式全体</span><h2>日経平均は朝の6万700円台から一転、6万円割れ。米国はエヌビディアとテスラが重し</h2><small>日本株・米国株の大きな流れ</small></div>
+
+<div class="item"><div class="num">1</div>
+<details open>
+<summary>日経平均は朝に792円高のあと続落、半導体株が重荷で6万円を保てず<span class="tag">日本株</span></summary>
+<div class="body">7日（月）の日経平均は、寄り付きのあと一時 <b>792円高の6万737円</b> まで上げましたが、そのあと売りに押されて <b>321円安の5万9,623円</b> で終わりました（メディアIR）。一日の値幅は <b>1,400円</b> をこえています。AI関連の会社の利益への不安から半導体株が売られ、フィスコによると、半導体の製造装置と素材の大手2社だけで日経平均を <b>約147円</b> 押し下げました。東証プライムでは <b>約57%</b> の銘柄が下がり、33業種のうち22業種が下落しています。売買代金は <b>8兆347億円</b> と多めでした。
+<div class="memo">📈 <b>メモ</b>：日経平均は値段の高い一部の株の影響を強く受けます（寄与度・連載10）。下げた銘柄の割合や TOPIX の動きも一緒に見ると、相場全体の広がりがつかみやすくなります。</div><br>
+<a href="https://www.media-ir.com/news/?p=190640" target="_blank" rel="noopener">出典: メディアIR「【株式市場】大引け、日経平均は３２１円安と続落、朝高一転６万円割れ、半導体株が重荷」</a> ／ <a href="https://www.zaikei.co.jp/article/20261207/880956.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均寄与度ランキング（大引け）～日経平均は続落」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">2</div>
+<details>
+<summary>米国株は3指数そろって下落。エヌビディアの決算書類の遅れとテスラの急落が響く<span class="tag">米国株</span></summary>
+<div class="body">7日（月）の米国株は、ナスダック総合が <b>1.49%安</b>、S&amp;P500が <b>1.02%安</b>、NYダウが <b>0.67%安</b> でした。フィスコは、エヌビディアが四半期の決算書類の提出を遅らせ、<b>社内の管理の仕組みに重大な弱点</b> があったと認めたことへの不安で、ハイテク株が売られたと伝えています。米国の市場まとめ（Investrade・JBizNews）によると、エヌビディアは <b>約6%</b> 下げ、テスラはスペースXとの合併の話し合いを打ち切ったことで <b>約10%</b> 急落しました。半導体株の指数（SOX）は金曜の6.4%安に続いて <b>約4%安</b> です。S&amp;P500の11業種のうち10業種が下がりました。
+<div class="memo">📈 <b>メモ</b>：時価総額のとても大きい数社が大きく動くと、指数全体が引っぱられます。ナスダックの下げがダウより大きい日は、ハイテク株が中心に売られた日と読めます。</div><br>
+<a href="https://www.zaikei.co.jp/article/20261208/880992.html" target="_blank" rel="noopener">出典: 財経新聞（フィスコ）「12月7日のNY為替・原油概況（訂正）」</a> ／ <a href="https://investrade.com/market-review-december-07-2026/" target="_blank" rel="noopener">Investrade「Market Review: December 07, 2026」</a> ／ <a href="https://jbiznews.com/stocks-fall-as-nvidia-tesla-lead-declines-before-fed-decision/" target="_blank" rel="noopener">JBizNews「Stocks Fall as Nvidia, Tesla Lead Declines Before Fed Decision」</a>
+</div>
+</details>
+</div>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ドル円</span><h2>ロイター「日銀は12月に利上げ、1月の追加には慎重」。ドル円は160円台前半へ</h2><small>円とドルを動かす材料</small></div>
+
+<div class="item"><div class="num">3</div>
+<details>
+<summary>きのうのドル円：東京で161円手前まで上げたあと、NYでは株安と介入への警戒で160円34銭<span class="tag">値動き</span></summary>
+<div class="body">東京の時間帯のドル円は、日経平均の上げ下げと米国の金利の動きにつれて <b>160円63銭〜160円98銭</b> を行き来し、161円が上値の目安とされました（DZH・OANDA掲載）。NYの時間帯は、ハイテク株安で市場が慎重になり円が買われたほか、日銀の12月の利上げの報道や <b>政府・日銀の介入（連載3）への警戒</b> もあって、<b>160円21銭</b> まで下げ、<b>160円34銭</b> で終わりました（フィスコ）。みんかぶによると、市場では「ドルの強さが一服し、金利の差によるドルの支えが弱まりつつある」との見方も出ています。
+<div class="memo">💱 <b>メモ</b>：株が大きく下がる日は、円が買われやすい傾向があります（安全資産・連載19）。ドル円の動きを、その日の株の動きと並べて見ると理由がつかみやすくなります。</div><br>
+<a href="https://www.oanda.jp/lab-education/market_news/mn_1047578_202612071538/" target="_blank" rel="noopener">出典: DZH「東京マーケットダイジェスト・7日 円もみ合い・株安」（OANDA掲載）</a> ／ <a href="https://www.zaikei.co.jp/article/20261208/880992.html" target="_blank" rel="noopener">財経新聞（フィスコ）「12月7日のNY為替・原油概況（訂正）」</a> ／ <a href="https://fx.minkabu.jp/news/386442" target="_blank" rel="noopener">みんかぶFX「ドル円、相場の潮目に変化の兆しが見え始めているとの指摘＝ＮＹ為替」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">4</div>
+<details>
+<summary>ロイター「日銀、12月に1.5%へ利上げ。そのあとの追加には慎重」――関係者の話<span class="tag-warn">日銀</span></summary>
+<div class="body">ロイターは7日、日銀の考えを知る4人の話として、日銀が <b>12月17・18日の会合で政策金利を1.25%から1.5%に引き上げる</b> 見通しだと伝えました（Investing.com掲載）。6月・9月に続く今年3回目の利上げです。一方で、円が大きく安くならない限り、<b>来年1月の続けての利上げは考えにくい</b> とし、関係者の一人は <b>1ドル＝170円</b> が警戒の目安になると話したということです。日本の7〜9月期のGDP（速報値）は年率 <b>0.1%</b> のマイナスでした（きょう8:50に改定値・連載8）。また、みんかぶによると、米国の大手証券は「日銀が利上げを速めるリスクを市場は小さく見すぎている」として、円買いの持ち高を続けるよう顧客に勧めています。
+<div class="memo">💱 <b>メモ</b>：利上げそのものだけでなく、「次はいつか」の見通しも相場を動かします。「今回で一休み」と受け取られると、利上げをしても円が強くなりにくいことがあります。</div><br>
+<a href="https://jp.investing.com/news/stock-market-news/article-93CH-1780959" target="_blank" rel="noopener">出典: Investing.com（ロイター）「日銀、12月利上げへ―その後の追加利上げには慎重な姿勢」</a> ／ <a href="https://fx.minkabu.jp/news/386449" target="_blank" rel="noopener">みんかぶFX「米大手証券、円ロング維持を推奨 日銀のタカ派リスクを市場は過小評価＝ＮＹ為替」</a>
+</div>
+</details>
+</div>
+
+<div class="chance">
+<div class="head">💡 円側の事情とドル側の事情</div>
+<div class="in"><b>円高の方向の材料</b>：日銀の12月の1.5%への利上げの見通し（ロイター・共同通信）。160〜161円台での介入への警戒。ハイテク株安で市場が慎重になった時の円買い。「ドルの金利の差による支えが弱まっている」との見方。<br><b>円安の方向の材料</b>：ロイターが伝えた「1月の続けての利上げには慎重」という日銀の姿勢。FRBも今週0.25%の利上げがほぼ確実と見られていること。米10年債利回りが5%台にあり、日米の金利の差が大きいままであること。</div>
+</div>
+<p class="src">出典：<a href="https://jp.investing.com/news/stock-market-news/article-93CH-1780959" target="_blank" rel="noopener">Investing.com（ロイター）「日銀、12月利上げへ―その後の追加利上げには慎重な姿勢」</a> ／ <a href="https://www.zaikei.co.jp/article/20261208/880992.html" target="_blank" rel="noopener">財経新聞（フィスコ）「12月7日のNY為替・原油概況（訂正）」</a> ／ <a href="https://fx.minkabu.jp/news/386442" target="_blank" rel="noopener">みんかぶFX「ドル円、相場の潮目に変化の兆しが見え始めているとの指摘＝ＮＹ為替」</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">きょうと今週の予定</span><h2>けさ8:50にGDP改定値。山場はあさって10日（木）朝4時のFOMCと夜22:30の米CPI</h2><small>時刻は日本時間</small></div>
+<ul class="yotei">
+<li><span class="t">12/8（火）8:30</span>日本 10月の毎月勤労統計（賃金）・家計調査</li>
+<li><span class="t">12/8（火）8:50</span><span class="hot">日本 7〜9月期のGDP改定値（連載8。速報値は年率−0.1%）・10月の国際収支</span></li>
+<li><span class="t">12/8（火）12:30</span>豪州の中央銀行の政策金利（予想は4.85%で据え置き）</li>
+<li><span class="t">12/8（火）22:30</span>米国 10月の貿易収支</li>
+<li><span class="t">12/9（水）10:00</span>NZの中央銀行の政策金利（予想は3.00%へ利上げ）／10:30 中国 11月の消費者物価</li>
+<li><span class="t">12/9（水）23:45</span>カナダの中央銀行の政策金利（予想は2.75%へ利上げ）</li>
+<li><span class="t">12/10（木）早朝</span>米国 ブロードコムの決算（米国時間9日）</li>
+<li><span class="t">12/10（木）4:00</span><span class="hot">FOMCの結果・FRBの金利見通し（4:30 ウォーシュ議長の記者会見）。0.25%の利上げが確実視</span></li>
+<li><span class="t">12/10（木）17:30</span>スイスの中央銀行の政策金利／日本 11月の企業物価指数（時刻なし）</li>
+<li><span class="t">12/10（木）22:30</span><span class="hot">米国 11月の消費者物価指数（CPI・連載1。予想 前月比+0〜+0.1%、コア+0.2%）・新規失業保険申請件数</span></li>
+<li><span class="t">12/11（金）</span>日本 メジャーSQ（連載28）／16:00 英国 10月のGDP／米国 つなぎ予算の期限（米国時間11日いっぱい）</li>
+<li><span class="t">12/12（土）4:00</span>ウォラーFRB理事の発言（4:15 クックFRB理事）</li>
+<li><span class="t">その先</span><span class="hot">日銀の金融政策決定会合 12月17・18日（1.5%への利上げの見通し）</span></li>
+</ul>
+<p class="src">※日時は変更されることがあります。予定と時刻は第30号と同じ出典（ザイFX！の予定表・フィスコ・みんかぶ・外為どっとコム）によります。GDP速報値の数字はロイター（Investing.com掲載）によります。出典：<a href="https://zai.diamond.jp/articles/-/500278" target="_blank" rel="noopener">ザイFX！「【12月7日～の週】為替相場の注目材料スケジュールと焦点」</a> ／ <a href="https://jp.investing.com/news/stock-market-news/article-1780354" target="_blank" rel="noopener">フィスコ「国内外の注目経済指標：主要中銀の政策判断と米CPIに注目」（Investing.com掲載）</a> ／ <a href="https://fx.minkabu.jp/pair/USDJPY" target="_blank" rel="noopener">みんかぶFX「米ドル/円」（経済指標の予定）</a> ／ <a href="https://fx.minkabu.jp/news/386339" target="_blank" rel="noopener">みんかぶFX「来週の主な予定 米CPIとFOMC、豪中銀 ナスダック23時間取引 米つなぎ予算期限」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/04/172827" target="_blank" rel="noopener">外為どっとコム「来週の日経平均見通し（12/7～12/11）」</a></p>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ひとこと用語</span><h2>連載31 <em>キャリートレード（きゃりーとれーど）</em></h2><small>株と為替の基礎を1日1つ</small></div>
+<div class="item"><div class="num">31</div>
+<details>
+<summary>金利の低い通貨でお金を借りて、金利の高い通貨で運び、金利の差をねらう取引<span class="tag-gold">用語</span></summary>
+<div class="body">日本の金利はほかの国より低いため、円を安く借りてドルなどにかえ、高い金利を受け取る取引が広く行われてきました。これを「円キャリートレード」と呼びます。円を売ってドルを買うので、円安の方向の力になります。反対に、日本の金利が上がったり、市場が不安になったりすると、この取引をやめる動き（円を買い戻す動き・連載17）が一度に出て、急な円高になることがあります。安い店で仕入れて高い店で売る商売が、仕入れ値が上がると一斉に店じまいする――そんなイメージです。</div>
+</details>
+</div>
+</section>
+
+<div class="pull">
+半導体株がまた売られ、日米の株が下がった週明けでした。日本と米国の「利上げ」が続く今週は、金利の動きと株の動きを並べて見ると、ドル円の理由が追いやすくなります。
+<small>— 株とドル円デイリー情報</small>
+</div>
+
+<footer>
+<div class="brand">📈 株とドル円デイリー情報</div>
+※公開されているWebの情報を自動で集めて要約したものです。特定の売買をすすめるものではありません。<br>
+数値は出典の時点のもので、遅れや誤りがあることがあります。投資の判断はご自身でお願いします。<br>
+FXはレバレッジにより大きな損失が出るおそれがあります。<br>
+生成: 2026-12-08
+</footer>
+</div>
+<div class="bn"><a href="./">📚 バックナンバー一覧へ戻る</a></div>
+</body>
+</html>
