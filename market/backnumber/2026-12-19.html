@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>株とドル円デイリー情報 ｜ 2026年12月19日（土） 第42号</title>
+<style>
+ :root{
+ --ink:#1e2a2a;
+ --accent:#0f4c5c;
+ --accent-soft:#3d7d8f;
+ --cream:#edf3f4;
+ --paper:#ffffff;
+ --gold:#b8923c;
+ --up:#c0392b;
+ --down:#2471a3;
+ }
+ *{box-sizing:border-box;margin:0;padding:0;}
+ body{font-family:'メイリオ',Meiryo,'Hiragino Kaku Gothic ProN',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;}
+ header{background:linear-gradient(135deg,#082f3a,#0f4c5c 55%,#3d7d8f);color:#fff;padding:30px 20px 26px;text-align:center;position:relative;overflow:hidden;}
+ header::after{content:"📈";position:absolute;right:16px;bottom:-6px;font-size:3.4rem;opacity:.18;}
+ header .kicker{font-size:.72rem;letter-spacing:.28em;opacity:.85;}
+ header h1{font-size:1.6rem;letter-spacing:.05em;margin:6px 0 4px;}
+ header p{font-size:.83rem;opacity:.92;}
+ .wrap{max-width:840px;margin:0 auto;padding:0;}
+ section{padding:26px 16px 10px;}
+ section.paper{background:var(--paper);}
+ section.cream{background:var(--cream);}
+ .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.74rem;font-weight:bold;letter-spacing:.12em;padding:5px 14px;border-radius:4px 4px 4px 0;box-shadow:0 2px 5px rgba(15,76,92,.25);white-space:nowrap;}
+ .cat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:8px 0 16px;}
+ .cat h2{font-size:1.12rem;color:var(--ink);font-weight:bold;}
+ .cat h2 em{color:var(--accent);font-style:normal;}
+ .cat small{color:#7d9599;font-size:.74rem;font-weight:normal;}
+ .item{position:relative;background:#fff;border:1px solid #d5e2e5;border-radius:10px;margin-bottom:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .cream .item{background:#fafdfd;}
+ .num{position:absolute;left:8px;top:2px;font-size:2.6rem;font-weight:900;color:var(--accent);opacity:.11;line-height:1;pointer-events:none;}
+ summary{cursor:pointer;padding:14px 44px 14px 54px;font-weight:bold;font-size:.98rem;list-style:none;position:relative;color:var(--ink);}
+ summary::-webkit-details-marker{display:none;}
+ summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--accent-soft);font-weight:bold;font-size:1.1rem;}
+ details[open] summary::after{content:"－";}
+ summary:hover{background:#f0f7f8;}
+ .body{padding:6px 18px 18px 54px;font-size:.91rem;color:#39494c;border-top:1px dashed #dbe7e9;}
+ .body a{color:var(--accent);word-break:break-all;}
+ b{color:var(--accent);}
+ .memo{display:block;background:#eef5f6;border-left:4px solid var(--accent-soft);border-radius:0 6px 6px 0;padding:8px 12px;margin-top:12px;font-size:.86rem;color:#0f4c5c;}
+ .memo b{color:#082f3a;}
+ .tag{display:inline-block;background:#e5eff1;color:var(--accent);border:1px solid #a9c8cf;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-warn{display:inline-block;background:#fdeede;color:#c05a1a;border:1px solid #f0c496;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-gold{display:inline-block;background:#f7efd7;color:#8a6a12;border:1px solid var(--gold);border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .nums{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5e2e5;font-size:.9rem;}
+ .nums th,.nums td{padding:9px 10px;border-bottom:1px solid #e3ecee;text-align:left;vertical-align:top;}
+ .nums th{background:#f0f7f8;color:var(--accent);font-size:.76rem;letter-spacing:.06em;font-weight:bold;}
+ .nums td.v{font-weight:bold;white-space:nowrap;}
+ .nums .up{color:var(--up);font-weight:bold;white-space:nowrap;}
+ .nums .down{color:var(--down);font-weight:bold;white-space:nowrap;}
+ .nums .flat{color:#7d9599;white-space:nowrap;}
+ .nums small{color:#7d9599;font-size:.72rem;font-weight:normal;}
+ .src{font-size:.74rem;color:#7d9599;margin:8px 2px 4px;}
+ .src a{color:var(--accent-soft);word-break:break-all;}
+ .chance{border:1px solid #d9e0c0;border-radius:10px;margin:6px 0 10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .chance .head{background:var(--accent);color:#fff;font-weight:bold;font-size:.86rem;letter-spacing:.06em;padding:8px 16px;}
+ .chance .in{background:#fffdf6;padding:12px 16px;font-size:.9rem;color:#4a4326;}
+ .chance .in b{color:#8a6a12;}
+ .yotei{list-style:none;background:#fff;border:1px solid #d5e2e5;border-radius:10px;padding:6px 14px;}
+ .yotei li{padding:8px 0;border-bottom:1px dashed #dbe7e9;font-size:.9rem;}
+ .yotei li:last-child{border-bottom:none;}
+ .yotei .t{display:inline-block;min-width:8.5em;color:var(--accent);font-weight:bold;}
+ .yotei .hot{color:#c05a1a;font-weight:bold;}
+ .pull{position:relative;max-width:680px;margin:22px 16px 4px;padding:18px 22px;border:1px solid #c3d8dc;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;background:#fff;font-size:1rem;color:var(--ink);}
+ @media (min-width:720px){.pull{margin:22px auto 4px;}}
+ .pull small{display:block;text-align:right;margin-top:8px;color:#7d9599;font-size:.78rem;font-weight:normal;}
+ footer{background:#082f3a;color:#d3e2e6;text-align:center;font-size:.76rem;padding:20px 16px 26px;margin-top:14px;}
+ footer .brand{font-weight:bold;letter-spacing:.14em;color:#fff;font-size:.9rem;margin-bottom:4px;}
+ .bn{text-align:center;padding:16px;background:#edf3f4;}
+ .bn a{color:#0f4c5c;font-weight:bold;text-decoration:none;border:1px solid #a9c8cf;background:#e5eff1;border-radius:6px;padding:8px 18px;display:inline-block;}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">MARKET DAILY ｜ 株式・ドル円</div>
+ <h1>📈 株とドル円デイリー情報</h1>
+ <p>2026年12月19日（土） ｜ 第42号（週末版） ｜ 株式市場の全体とドル円の重要ニュース</p>
+</header>
+<div class="wrap">
+
+<section class="paper">
+<div class="cat"><span class="badge">けさの数字</span><h2>日米とも週間で上昇。日経平均は8営業日ぶりに6万円台、日銀の利上げ後もドル円は161円台後半</h2><small>12/19 6:00 時点</small></div>
+<table class="nums">
+<tr><th>指標</th><th>値</th><th>前日比</th></tr>
+<tr><td>日経平均<br><small>12/18（金）終値</small></td><td class="v">60,482.35</td><td class="up">+716.39<br>（+1.20%）<br><small>週間 +2,917.74</small><br><small>（+5.07%）</small></td></tr>
+<tr><td>TOPIX<br><small>12/18（金）終値</small></td><td class="v">3,844.38</td><td class="up">+28.41<br>（+0.74%）<br><small>週間 +65.14</small><br><small>（+1.72%）</small></td></tr>
+<tr><td>NYダウ<br><small>12/18（金）終値・米国時間</small></td><td class="v">49,574.63</td><td class="up">+600.84<br>（+1.23%）<br><small>週間 +580.75</small><br><small>（+1.19%）</small></td></tr>
+<tr><td>S&amp;P500<br><small>12/18（金）終値・米国時間</small></td><td class="v">7,302前後</td><td class="up">+105前後<br>（+1.47%前後）<br><small>週間 約+3.3%</small></td></tr>
+<tr><td>ナスダック総合<br><small>12/18（金）終値・米国時間</small></td><td class="v">24,890前後</td><td class="up">+468前後<br>（+1.92%前後）<br><small>週間 約+5.5%</small></td></tr>
+<tr><td>ドル円<br><small>12/19（土）6:00 時点</small></td><td class="v">161.85〜161.86円</td><td class="up">+0.32円<br><small>円安・前日の同じころ比</small><br><small>先週末161.37円比</small><br><small>約0.5円の円安</small><br><small>週の高値162.26円</small><br><small>週の安値160.78円</small></td></tr>
+<tr><td>米10年債利回り<br><small>12/18（金）米国時間</small></td><td class="v">4.98%前後</td><td class="flat">ほぼ横ばい<br><small>先週末4.88%前後から</small><br><small>約0.1ポイント上昇</small></td></tr>
+</table>
+<p class="src">※日経平均・TOPIXは財経新聞（フィスコ）の終値で、日経平均の週間の差（+2,917.74円・+5.07%）はダイヤモンド・ザイの記事と一致しています。TOPIXの週間の差は、第35号の先週末の終値（3,779.24）から計算しました。ダウの終値は日本経済新聞の値で、ロイターの速報の終値（49,581.44）とは約7ドルの差です。S&amp;P500とナスダックは、ロイターの速報の終値（7,302.03・24,892.04）と、ほかの集計（7,301.54・24,888.18）に数ポイントの差があるため「前後」としました。週間の差・率は、第35号の先週末の終値から本紙が計算したおおよその値です。ドル円の6時の値は共同通信で、前日比は、きのう6時の161.52〜161.54円と比べた本紙の計算です。今週の高値は第41号、安値は外為どっとコムの値（160.776円）です。米10年債利回りは、AP通信（取引中に4.98%、前日の終盤は4.99%）とヤフー・ファイナンスの表示（4.98%台）によります。<br>出典：<a href="https://www.zaikei.co.jp/article/20261218/883188.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均大引け：前日比716.39円高の60482.35円」</a> ／ <a href="https://diamond.jp/zai/articles/-/1077127" target="_blank" rel="noopener">ダイヤモンド・ザイ「来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！」</a> ／ <a href="https://www.beloud.com/news/153182996" target="_blank" rel="noopener">日本経済新聞（Beloud掲載）「NYダウ3日続伸、600ドル高 大型ハイテクや消費関連に買い」</a> ／ <a href="https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229" target="_blank" rel="noopener">ロイター（Investing.com掲載）「Stocks rise for third day but Micron stalls chip rally」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026121902000011/" target="_blank" rel="noopener">共同通信「為替相場 19日（日本時間6時）」（OANDA掲載）</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/18/164503" target="_blank" rel="noopener">外為どっとコム「日銀12月金融政策決定会合総括」</a> ／ <a href="https://www.2news.com/news/national/us-stocks-are-drifting-higher-a-day-after-wall-streets-euphoric-rally/article_dfe1df59-e60b-5930-b210-30d06bfa25b3.html" target="_blank" rel="noopener">AP通信（2news掲載）「US stocks rise toward the finish of their first winning week in the last 3」</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">株式全体</span><h2>1週間のふりかえり：前半はAI・半導体への不安で下げ、後半は大きく買い戻されて日米とも週間で上昇</h2><small>日本株・米国株の大きな流れ</small></div>
+
+<div class="item"><div class="num">1</div>
+<details open>
+<summary>日経平均は金曜に716円高で6万円台を回復。週間では2,917円高<span class="tag">日本株</span></summary>
+<div class="body">今週の日経平均は、月曜に1,119円高と先週末の急落から戻したあと、火曜は485円安、水曜は165円安と2日続けて下げました（第38〜40号）。木曜は米国の半導体株の急反発を受けて1,732円高（第41号）、金曜（18日）も続けて上げ、<b>716円39銭高の6万482円35銭（+1.20%）</b>で終わりました。終値で6万円を上回るのは8営業日ぶりです（ダイヤモンド・ザイ）。金曜は昼に日銀が予想どおりの利上げを決め、一時は1,100円をこえる上げとなりましたが、その後は上げ幅を縮めています（外為どっとコム）。週間では<b>2,917円74銭高（+5.07%）</b>、TOPIXは<b>+1.72%</b>で、半導体などの株価の高い銘柄の上げが日経平均を大きく押し上げた1週間でした。
+<div class="memo">📈 <b>メモ</b>：日経平均の週間+5.07%に対して、TOPIXは+1.72%でした。2つの差が大きい週は、上げが一部の大きな銘柄に集まっていたと読めます（寄与度・連載10）。</div><br>
+<a href="https://www.zaikei.co.jp/article/20261218/883188.html" target="_blank" rel="noopener">出典: 財経新聞（フィスコ）「日経平均大引け：前日比716.39円高の60482.35円」</a> ／ <a href="https://diamond.jp/zai/articles/-/1077127" target="_blank" rel="noopener">ダイヤモンド・ザイ「来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/18/164503" target="_blank" rel="noopener">外為どっとコム「日銀12月金融政策決定会合総括」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">2</div>
+<details>
+<summary>米国株は3日続伸。S&amp;P500の11業種すべてが上がり、3週ぶりの週間の上げ<span class="tag">米国株</span></summary>
+<div class="body">今週の米国株は、月曜（ダウ494ドル安）と火曜（786ドル安）に、エヌビディアの中国向けの出荷停止の報道などで下げましたが、水曜から3日続けて上げました（第38〜41号）。金曜（18日）はダウが<b>600ドル84セント高の4万9,574ドル63セント</b>（日本経済新聞）。ロイターによると、S&amp;P500の11業種すべてが上がり、特に一般消費財（自動車・ネット通販・旅行など）が2%あまり上げました。ナスダックは約1.9%高です。株や指数の先物・オプションの期限が重なる日（クアドラプル・ウィッチング・連載41）で、期限を迎える取引の量は過去最大とされましたが、取引の終わりに大きな混乱はありませんでした（ロイター）。ダウとS&amp;P500にとっては、3週ぶりの週間の上げです（AP通信）。12月のミシガン大学の消費者態度指数（確報）は<b>56.4</b>で、予想（55.8）と速報（55.7）を上回りました。
+<div class="memo">📈 <b>メモ</b>：週の前半に下げ、後半に戻した週は、週間の数字だけを見ると落ち着いて見えます。1日ごとの動きも並べると、その週にどれだけ揺れたかがわかります。</div><br>
+<a href="https://www.beloud.com/news/153182996" target="_blank" rel="noopener">出典: 日本経済新聞（Beloud掲載）「NYダウ3日続伸、600ドル高 大型ハイテクや消費関連に買い」</a> ／ <a href="https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229" target="_blank" rel="noopener">ロイター（Investing.com掲載）「Stocks rise for third day but Micron stalls chip rally」</a> ／ <a href="https://www.2news.com/news/national/us-stocks-are-drifting-higher-a-day-after-wall-streets-euphoric-rally/article_dfe1df59-e60b-5930-b210-30d06bfa25b3.html" target="_blank" rel="noopener">AP通信（2news掲載）「US stocks rise toward the finish of their first winning week in the last 3」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">3</div>
+<details>
+<summary>マイクロンは好決算でも下落。半導体株の2日間の急反発にひと区切り<span class="tag">決算</span></summary>
+<div class="body">木曜の取引のあとに決算を出したメモリー半導体のマイクロン・テクノロジーは、売上高・利益とも予想を上回りましたが、金曜の株価は下げました。ロイターによると、米国の輸出の規制や中国での弱さ、データセンターの規制の強まりを注意点として挙げたことが嫌われ、約6%安。取引中には一時10%ほど下げる場面もありました（AP通信）。フィラデルフィア半導体株指数は、それまでの2日間で<b>15.2%</b>上げ、2002年11月以来の大きな2日間の上げとなっていましたが、金曜は小幅な動きにとどまりました（ロイター）。エヌビディアは朝の下げを取り戻して上げて終わっています。スポーツ用品のナイキも、売上高が予想に届かず、中国での売上の落ち込みで約5%下げました（AP通信）。
+<div class="memo">📈 <b>メモ</b>：短い間に大きく上げたあとは、良いニュースが出ても「期待ほどではない」部分に目が向きやすくなります（織り込み・連載30）。数字の良し悪しと株価の動きが逆になる日があるのはこのためです。</div><br>
+<a href="https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229" target="_blank" rel="noopener">出典: ロイター（Investing.com掲載）「Stocks rise for third day but Micron stalls chip rally」</a> ／ <a href="https://www.2news.com/news/national/us-stocks-are-drifting-higher-a-day-after-wall-streets-euphoric-rally/article_dfe1df59-e60b-5930-b210-30d06bfa25b3.html" target="_blank" rel="noopener">AP通信（2news掲載）「US stocks rise toward the finish of their first winning week in the last 3」</a>
+</div>
+</details>
+</div>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ドル円</span><h2>日銀は1.5%へ利上げ。それでも「次」の話が出ず、ドル円は161円台後半で週越し</h2><small>円とドルを動かす材料</small></div>
+
+<div class="item"><div class="num">4</div>
+<details>
+<summary>日銀が政策金利を1.5%程度へ。年3回の利上げは37年ぶり、賛成7・反対2<span class="tag">日銀</span></summary>
+<div class="body">日銀は18日の金融政策決定会合で、政策金利を<b>1.25%程度から1.5%程度</b>へ引き上げると決めました（21日から）。6月・9月に続く今年3回目の利上げで、年に3回の利上げはバブルのころ以来37年ぶり（NHK）、1.5%は1995年以来の高さです。発表は11時53分ごろで、市場の予想どおりでした。票は<b>賛成7・反対2</b>で、浅田委員と佐藤委員が、これまでの利上げの効き目を見きわめたいとして据え置きを主張しました（外為どっとコム）。声明は、基調的な物価上昇率を「2%の目標とおおむね整合的な水準」と、9月の「2%に近づいている」から一歩進め、「引き続き政策金利を引き上げ」ていく方針も残しています（OANDA）。日本の10年債の利回りは2.690%に上がりました（外為どっとコム）。
+<div class="memo">💱 <b>メモ</b>：反対票は、決定そのものより「委員の考えがどれだけそろっているか」を示します。反対が多いと、次の利上げまでの間隔が空くのではとの見方につながることがあります。</div><br>
+<a href="https://news.web.nhk/newsweb/na/nd-20261218de93478" target="_blank" rel="noopener">出典: NHK「日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/" target="_blank" rel="noopener">OANDA「【日銀会合】1.50%へ利上げ、賛成7・反対2｜声明と会見の要点」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/18/164503" target="_blank" rel="noopener">外為どっとコム「日銀12月金融政策決定会合総括」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">5</div>
+<details>
+<summary>植田総裁は次の利上げの時期に触れず。ドル円は160円78銭から161円台後半へ戻す<span class="tag">要人発言</span></summary>
+<div class="body">15:30からの会見で植田総裁は、利上げを続ける方向は適切としつつ、<b>次の利上げの時期やペースは「予断を持っていない」</b>と述べました。為替が物価に与える影響は以前より大きくなっているとも話しています（ザイFX！・OANDA）。ドル円は、結果の前の161円60銭台から、会見の前後に<b>160円78銭</b>まで下げましたが、共同通信は、会見を受けて利上げのペースは速まらないとの見方から円が売られる場面もあったと伝えています。夜は、ミシガン大学の指数が予想を上回ったことなどでドルが買われ、NYの時間帯は161円45〜77銭で上げました（フィスコ）。けさ6時は<b>161円85〜86銭</b>で、利上げの前より円安の水準です。みんかぶは、欧州の銀行のアナリストの「日本の実質金利（きょうの用語）は、ほかの先進国と比べてとても低い」との見方を紹介しています。
+<div class="memo">💱 <b>メモ</b>：予想どおりの利上げの日は、決定そのものより「次の話」で相場が動きやすくなります。今回は次の話が出なかったため、円は買われにくくなりました（織り込み・連載30）。</div><br>
+<a href="https://zai.diamond.jp/articles/-/501062" target="_blank" rel="noopener">出典: ザイFX！「ドル円、161円台を回復 植田総裁は利上げペースについて言及せず」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026121801001746/" target="_blank" rel="noopener">共同通信「東京円、161円台前半」（OANDA掲載）</a> ／ <a href="https://zai.diamond.jp/articles/-/501098" target="_blank" rel="noopener">ザイFX！（フィスコ）「12月18日のNY為替・原油概況」</a> ／ <a href="https://fx.minkabu.jp/news/387648" target="_blank" rel="noopener">みんかぶFX「ドル円、日銀後の下げを完全に解消 円の弱点は実質金利の低さ」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026121902000011/" target="_blank" rel="noopener">共同通信「為替相場 19日（日本時間6時）」（OANDA掲載）</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">6</div>
+<details>
+<summary>今週のドル円：162円26銭まで上げ、日銀を前に160円台へ。週間では約0.5円の円安<span class="tag">値動き</span></summary>
+<div class="body">今週のドル円は、先週末のNYの終値<b>161円37銭</b>から始まりました。日銀短観（連載35）が強い内容だった月曜のあとも円安の流れが続き、水曜から木曜にかけて<b>162円26銭</b>と約4か月半ぶりの円安の水準を付けました（第40・41号）。その後、日銀の会合を前に円売りの持ち高を減らす動きが出て、木曜の夜に161円05銭、金曜の会見の前後に<b>160円78銭</b>まで円高に戻しています。利上げが決まったあとは円が買われ続けず、週の終わりは161円台後半に戻りました。けさ6時の161円85銭は、先週末と比べて約0.5円の円安です。NYの時間帯には、NY連銀のウィリアムズ総裁が、物価の動きからはより引き締めた金融政策が必要と述べ、市場は来年もFRBの利上げが続くと見ています（ロイター）。
+<div class="memo">💱 <b>メモ</b>：日本が利上げをしても、米国の利上げが続くと見られていれば、2つの国の金利の差（連載37）はなかなか縮みません。日米の両方の「次の一手」を並べて見るのがコツです。</div><br>
+<a href="https://zai.diamond.jp/articles/-/501098" target="_blank" rel="noopener">出典: ザイFX！（フィスコ）「12月18日のNY為替・原油概況」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/18/164503" target="_blank" rel="noopener">外為どっとコム「日銀12月金融政策決定会合総括」</a> ／ <a href="https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229" target="_blank" rel="noopener">ロイター（Investing.com掲載）「Stocks rise for third day but Micron stalls chip rally」</a>
+</div>
+</details>
+</div>
+
+<div class="chance">
+<div class="head">💡 円側の事情とドル側の事情</div>
+<div class="in"><b>円高の方向の材料</b>：日銀が「引き続き政策金利を引き上げ」る方針を声明に残したこと。日本の10年債の利回りが2.69%に上がっていること。162円に近づくと、為替介入（連載3）への警戒が強まりやすいこと。<br><b>円安の方向の材料</b>：植田総裁が次の利上げの時期を示さなかったこと。日本の実質金利がほかの国と比べて低いままであること。米10年債利回りが4.98%前後と高く、FRBの要人が来年の利上げに前向きなこと。株高で、安全資産（連載19）とされる円の買いが出にくいこと。</div>
+</div>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">きょうと今週の予定</span><h2>来週はクリスマスの週。23日に米国のPCE物価とGDP、24日に植田総裁の講演</h2><small>時刻は日本時間</small></div>
+<ul class="yotei">
+<li><span class="t">12/21（月）</span>日銀の新しい政策金利（1.5%程度）が始まる／中国の最優遇貸出金利（LPR）</li>
+<li><span class="t">12/22（火）9:30</span>オーストラリアの中央銀行の議事要旨。16:00 英国 7〜9月期のGDP（確定値）</li>
+<li><span class="t">12/23（水）0:00</span>米国 12月の消費者信頼感指数（コンファレンス・ボード）</li>
+<li><span class="t">12/23（水）8:50</span>日銀 10月の会合の議事要旨（連載12）</li>
+<li><span class="t">12/23（水）22:30</span><span class="hot">米国 11月のPCE物価指数（連載15・コアの予想は前の年比3.3%）／7〜9月期のGDP（確定値）／耐久財受注／新規失業保険申請件数</span></li>
+<li><span class="t">12/24（木）</span><span class="hot">植田総裁の講演（経団連の会合）</span>／米国株は短縮取引（日本時間25日3:00まで）</li>
+<li><span class="t">12/25（金）8:30</span>日本 12月の東京都区部の消費者物価指数（生鮮食品を除く予想は前の年比3.2%、11月は2.9%）</li>
+<li><span class="t">12/25（金）</span>米国・欧州の市場はクリスマスで休場（東京市場は通常どおり）</li>
+</ul>
+<p class="src">※日時は変更されることがあります。植田総裁の講演の時刻は未定です。出典：<a href="https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729" target="_blank" rel="noopener">FXStreet「Forecasting the upcoming week: US PCE inflation before the Christmas break」</a> ／ <a href="https://diamond.jp/zai/articles/-/1077127" target="_blank" rel="noopener">ダイヤモンド・ザイ「来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/" target="_blank" rel="noopener">OANDA「【日銀会合】1.50%へ利上げ、賛成7・反対2」</a></p>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ひとこと用語</span><h2>連載42 <em>実質金利（じっしつ きんり）</em></h2><small>株と為替の基礎を1日1つ</small></div>
+<div class="item"><div class="num">42</div>
+<details>
+<summary>見た目の金利から、物価の上がり方を引いた「本当の」金利<span class="tag-gold">用語</span></summary>
+<div class="body">ニュースで聞く金利（名目金利）から、物価の上昇率を引いたものを実質金利といいます。たとえば金利が1.5%でも、物価が年に3%上がっていれば、実質金利はおよそマイナス1.5%です。お年玉を貯金して1年で1.5%増えても、ほしいゲームの値段が3%上がっていたら、買える力はかえって減ってしまう、というイメージです。お金を預ける人から見ると、実質金利が高い国の通貨ほど持つ魅力が大きくなるため、為替の材料としてよく注目されます。日銀が利上げをしても、物価の上がり方がそれ以上なら、実質金利は低いままという点がポイントです。</div>
+</details>
+</div>
+</section>
+
+<div class="pull">
+日銀の利上げという大きな山を越えた1週間でした。来週は休みの多いクリスマスの週。取引が少ない時は値が飛びやすいので、数字は落ち着いて確かめていきましょう。
+<small>— 株とドル円デイリー情報</small>
+</div>
+
+<footer>
+<div class="brand">📈 株とドル円デイリー情報</div>
+※公開されているWebの情報を自動で集めて要約したものです。特定の売買をすすめるものではありません。<br>
+数値は出典の時点のもので、遅れや誤りがあることがあります。投資の判断はご自身でお願いします。<br>
+FXはレバレッジにより大きな損失が出るおそれがあります。<br>
+生成: 2026-12-19
+</footer>
+</div>
+<div class="bn"><a href="./">📚 バックナンバー一覧へ戻る</a></div>
+</body>
+</html>
