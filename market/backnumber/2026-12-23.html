@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>株とドル円デイリー情報 ｜ 2026年12月23日（水） 第46号</title>
+<style>
+ :root{
+ --ink:#1e2a2a;
+ --accent:#0f4c5c;
+ --accent-soft:#3d7d8f;
+ --cream:#edf3f4;
+ --paper:#ffffff;
+ --gold:#b8923c;
+ --up:#c0392b;
+ --down:#2471a3;
+ }
+ *{box-sizing:border-box;margin:0;padding:0;}
+ body{font-family:'メイリオ',Meiryo,'Hiragino Kaku Gothic ProN',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;}
+ header{background:linear-gradient(135deg,#082f3a,#0f4c5c 55%,#3d7d8f);color:#fff;padding:30px 20px 26px;text-align:center;position:relative;overflow:hidden;}
+ header::after{content:"📈";position:absolute;right:16px;bottom:-6px;font-size:3.4rem;opacity:.18;}
+ header .kicker{font-size:.72rem;letter-spacing:.28em;opacity:.85;}
+ header h1{font-size:1.6rem;letter-spacing:.05em;margin:6px 0 4px;}
+ header p{font-size:.83rem;opacity:.92;}
+ .wrap{max-width:840px;margin:0 auto;padding:0;}
+ section{padding:26px 16px 10px;}
+ section.paper{background:var(--paper);}
+ section.cream{background:var(--cream);}
+ .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.74rem;font-weight:bold;letter-spacing:.12em;padding:5px 14px;border-radius:4px 4px 4px 0;box-shadow:0 2px 5px rgba(15,76,92,.25);white-space:nowrap;}
+ .cat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:8px 0 16px;}
+ .cat h2{font-size:1.12rem;color:var(--ink);font-weight:bold;}
+ .cat h2 em{color:var(--accent);font-style:normal;}
+ .cat small{color:#7d9599;font-size:.74rem;font-weight:normal;}
+ .item{position:relative;background:#fff;border:1px solid #d5e2e5;border-radius:10px;margin-bottom:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .cream .item{background:#fafdfd;}
+ .num{position:absolute;left:8px;top:2px;font-size:2.6rem;font-weight:900;color:var(--accent);opacity:.11;line-height:1;pointer-events:none;}
+ summary{cursor:pointer;padding:14px 44px 14px 54px;font-weight:bold;font-size:.98rem;list-style:none;position:relative;color:var(--ink);}
+ summary::-webkit-details-marker{display:none;}
+ summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--accent-soft);font-weight:bold;font-size:1.1rem;}
+ details[open] summary::after{content:"－";}
+ summary:hover{background:#f0f7f8;}
+ .body{padding:6px 18px 18px 54px;font-size:.91rem;color:#39494c;border-top:1px dashed #dbe7e9;}
+ .body a{color:var(--accent);word-break:break-all;}
+ b{color:var(--accent);}
+ .memo{display:block;background:#eef5f6;border-left:4px solid var(--accent-soft);border-radius:0 6px 6px 0;padding:8px 12px;margin-top:12px;font-size:.86rem;color:#0f4c5c;}
+ .memo b{color:#082f3a;}
+ .tag{display:inline-block;background:#e5eff1;color:var(--accent);border:1px solid #a9c8cf;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-warn{display:inline-block;background:#fdeede;color:#c05a1a;border:1px solid #f0c496;border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .tag-gold{display:inline-block;background:#f7efd7;color:#8a6a12;border:1px solid var(--gold);border-radius:4px;padding:1px 8px;font-size:.7rem;margin-left:6px;vertical-align:middle;font-weight:normal;}
+ .nums{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5e2e5;font-size:.9rem;}
+ .nums th,.nums td{padding:9px 10px;border-bottom:1px solid #e3ecee;text-align:left;vertical-align:top;}
+ .nums th{background:#f0f7f8;color:var(--accent);font-size:.76rem;letter-spacing:.06em;font-weight:bold;}
+ .nums td.v{font-weight:bold;white-space:nowrap;}
+ .nums .up{color:var(--up);font-weight:bold;white-space:nowrap;}
+ .nums .down{color:var(--down);font-weight:bold;white-space:nowrap;}
+ .nums .flat{color:#7d9599;white-space:nowrap;}
+ .nums small{color:#7d9599;font-size:.72rem;font-weight:normal;}
+ .src{font-size:.74rem;color:#7d9599;margin:8px 2px 4px;}
+ .src a{color:var(--accent-soft);word-break:break-all;}
+ .chance{border:1px solid #d9e0c0;border-radius:10px;margin:6px 0 10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+ .chance .head{background:var(--accent);color:#fff;font-weight:bold;font-size:.86rem;letter-spacing:.06em;padding:8px 16px;}
+ .chance .in{background:#fffdf6;padding:12px 16px;font-size:.9rem;color:#4a4326;}
+ .chance .in b{color:#8a6a12;}
+ .yotei{list-style:none;background:#fff;border:1px solid #d5e2e5;border-radius:10px;padding:6px 14px;}
+ .yotei li{padding:8px 0;border-bottom:1px dashed #dbe7e9;font-size:.9rem;}
+ .yotei li:last-child{border-bottom:none;}
+ .yotei .t{display:inline-block;min-width:8.5em;color:var(--accent);font-weight:bold;}
+ .yotei .hot{color:#c05a1a;font-weight:bold;}
+ .pull{position:relative;max-width:680px;margin:22px 16px 4px;padding:18px 22px;border:1px solid #c3d8dc;border-left:5px solid var(--accent);border-radius:0 10px 10px 0;background:#fff;font-size:1rem;color:var(--ink);}
+ @media (min-width:720px){.pull{margin:22px auto 4px;}}
+ .pull small{display:block;text-align:right;margin-top:8px;color:#7d9599;font-size:.78rem;font-weight:normal;}
+ footer{background:#082f3a;color:#d3e2e6;text-align:center;font-size:.76rem;padding:20px 16px 26px;margin-top:14px;}
+ footer .brand{font-weight:bold;letter-spacing:.14em;color:#fff;font-size:.9rem;margin-bottom:4px;}
+ .bn{text-align:center;padding:16px;background:#edf3f4;}
+ .bn a{color:#0f4c5c;font-weight:bold;text-decoration:none;border:1px solid #a9c8cf;background:#e5eff1;border-radius:6px;padding:8px 18px;display:inline-block;}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">MARKET DAILY ｜ 株式・ドル円</div>
+ <h1>📈 株とドル円デイリー情報</h1>
+ <p>2026年12月23日（水） ｜ 第46号 ｜ 株式市場の全体とドル円の重要ニュース</p>
+</header>
+<div class="wrap">
+
+<section class="paper">
+<div class="cat"><span class="badge">けさの数字</span><h2>半導体の売りで日経平均は反落、ナスダックも1.1%安。ドル円は161円60銭台後半でほぼ横ばい</h2><small>12/23 6:00 時点</small></div>
+<table class="nums">
+<tr><th>指標</th><th>値</th><th>前日比</th></tr>
+<tr><td>日経平均<br><small>12/22（火）終値</small></td><td class="v">61,013.60</td><td class="down">−425.16（−0.69%）</td></tr>
+<tr><td>TOPIX<br><small>12/22（火）終値</small></td><td class="v">3,921.51</td><td class="up">+11.82（+0.30%）</td></tr>
+<tr><td>NYダウ<br><small>12/22（火）終値・米国時間</small></td><td class="v">49,781〜<br>49,787</td><td class="flat">−12〜−19（−0.02〜−0.04%）</td></tr>
+<tr><td>S&amp;P500<br><small>12/22（火）終値・米国時間</small></td><td class="v">7,314〜<br>7,318</td><td class="down">−31〜−35（−0.42〜−0.47%）</td></tr>
+<tr><td>ナスダック総合<br><small>12/22（火）終値・米国時間</small></td><td class="v">24,745.98</td><td class="down">−271.30（−1.08%）</td></tr>
+<tr><td>ドル円<br><small>12/23（水）6:00 時点</small></td><td class="v">161.67〜<br>161.68円</td><td class="flat">−0.05円（前日の同じころ比）<br><small>きのう6時は161.72〜161.73円</small></td></tr>
+<tr><td>米10年債利回り<br><small>12/22（火）米国時間</small></td><td class="v">5.01%</td><td class="flat">−0.01<br><small>月曜の終わりは5.02%</small></td></tr>
+</table>
+<p class="src">※日経平均とTOPIXは財経新聞（フィスコ）の値で、日経平均はザイFX！とも一致。前の日の終値（61,438.76／3,909.69）から計算しても合います。<br>
+米国株はAP通信の数字です。別の速報の集計でもナスダックは同じ値（24,745.98）でしたが、ダウとS&amp;P500は集計によって数ドル・数ポイントの差があるため幅で示しました。いずれも月曜の終値から計算が合います。<br>
+米10年債利回りはAP通信（5.01%、月曜5.02%）によります。NY市場の始まりは5.022%（みんかぶ）で、日中も5.00〜5.01%前後と伝えられており、食い違いはありません。<br>
+ドル円は共同通信の6時の値です。NY市場の終わりの値（161円71銭：フィスコ）とも食い違いはありません。<br>
+出典：<a href="https://www.zaikei.co.jp/article/20261222/883750.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均大引け：前日比425.16円安の61013.60円」</a> ／ <a href="https://zai.diamond.jp/articles/-/501204" target="_blank" rel="noopener">ザイFX！（フィスコ）「日経平均大引け：前日比425.16円安の61013.60円」</a> ／ <a href="https://newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html" target="_blank" rel="noopener">AP通信（Newser掲載）「Tech stocks fall and help break Wall Street's 4-day winning streak」</a> ／ <a href="https://fx.minkabu.jp/news/387859" target="_blank" rel="noopener">みんかぶFX「米１０年債は５．０２％で始まる＝ＮＹ債券オープン」</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026122302000005/" target="_blank" rel="noopener">共同通信「為替相場 23日（日本時間6時）」（OANDA掲載）</a> ／ <a href="https://www.zaikei.co.jp/article/20261223/883783.html" target="_blank" rel="noopener">財経新聞（フィスコ）「12月22日のNY為替概況」</a></p>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">株式全体</span><h2>米国の「対中半導体輸出規制」で、日米とも半導体株が売られる</h2><small>日本株・米国株の大きな流れ</small></div>
+
+<div class="item"><div class="num">1</div>
+<details open>
+<summary>日経平均は4日ぶりに反落、425円安の6万1,013円。半導体2銘柄で約374円の押し下げ<span class="tag">日本株</span></summary>
+<div class="body">きのうの日経平均は<b>425円安の6万1,013円</b>で、4日ぶりに下がりました（フィスコ）。午前は6万1,600円台まで上げる場面もありましたが、米国の上院で半導体の輸出規制の法案が通り、米国の半導体株の指数が下げたことが重しになり、午後1時半すぎから売りが強まって安値の近くで終わりました。値下がりの大きかった半導体の装置の大手2社だけで、日経平均を<b>約374円</b>押し下げています（フィスコ）。一方、TOPIXは<b>+0.30%</b>と上がり、自動車・医薬品・不動産などが買われました。東証プライムの売買代金は<b>約7兆314億円</b>、値上がりした銘柄は全体の<b>約60%</b>でした（フィスコ）。
+<div class="memo">📈 <b>メモ</b>：日経平均が下げてTOPIXが上がる日は、「一部の値段の高い株が下げただけで、全体では買われた株のほうが多い」というサインです（寄与度：連載10）。2つの指数を並べて見ると、相場の中身がわかります。</div><br>
+<a href="https://www.zaikei.co.jp/article/20261222/883753.html" target="_blank" rel="noopener">出典: 財経新聞（フィスコ）「日経平均は反落、半導体関連株が重しもTOPIXは上昇」</a> ／ <a href="https://www.zaikei.co.jp/article/20261222/883757.html" target="_blank" rel="noopener">財経新聞（フィスコ）「日経平均寄与度ランキング（大引け）～日経平均は4日ぶり反落」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">2</div>
+<details>
+<summary>米国株は5日ぶりに下落。対中の半導体輸出規制の法案が議会を通り、ナスダックは1.1%安<span class="tag">米国株</span></summary>
+<div class="body">米国時間22日（火）は、ナスダック総合が<b>−1.08%</b>、S&amp;P500が<b>約−0.4%</b>で、S&amp;P500の連続上昇は4日で止まりました。ダウはほぼ横ばいでした（AP通信）。最先端の半導体と製造装置を中国へ出すことを制限する法案が、週末の上院に続いて下院でも可決され、トランプ大統領の署名を待つ形になりました（AP通信）。米国の半導体会社の売り上げの伸びが抑えられることや、中国の報復への心配から、エヌビディアが<b>4.6%</b>、AMDが<b>5.8%</b>下げるなど半導体株が売られました（AP通信）。エヌビディアは、S&amp;Pグローバルが信用格付けを引き下げたことも重なりました（AP通信）。
+<div class="memo">📈 <b>メモ</b>：ナスダックは大きく下げたのに、ダウはほぼ横ばいという日は、売りが特定の業種（今回は半導体）に集中した日です。3つの指数の下げ幅の差から、どの業種が動いたかを読み取れます。</div><br>
+<a href="https://newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html" target="_blank" rel="noopener">出典: AP通信（Newser掲載）「Tech stocks fall and help break Wall Street's 4-day winning streak」</a> ／ <a href="https://qz.com/nasdaq-chip-stocks-china-export-bill-122226" target="_blank" rel="noopener">Quartz「Nasdaq drops 1.1% as chip stocks fall on China export bill」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">3</div>
+<details>
+<summary>12月の米国の消費者信頼感は92.2と大きく悪化。原油は中東の緊張で3%をこえる上げ<span class="tag">金利</span></summary>
+<div class="body">きのう発表された12月の米国の消費者信頼感指数（きょうの用語）は<b>92.2</b>で、予想の<b>101.8</b>を大きく下回り、11月の102.4（改定値）からも下がりました（フィスコ）。調査をしたコンファレンス・ボードは、FRBが示した金利の引き上げも下がった理由の一部だろう、としています（AP通信）。一方、イラク・クウェート周辺の緊張が伝わって原油が上がり、北海の原油（ブレント）は<b>3.6%高の1バレル93.90ドル</b>になりました（AP通信・フィスコ）。米国の長期金利（連載25）は<b>5.01%</b>と月曜とほぼ同じでした（AP通信）。FRBの高官からは、原油高と物価の高さから来年少なくとも2回の利上げを見込む声が出ています（AP通信）。
+<div class="memo">📈 <b>メモ</b>：景気が弱いという数字（消費者の気持ちの悪化）と、物価を押し上げる数字（原油高）が同じ日に出ると、金利は上にも下にも動きにくくなります。きょう夜のPCE物価で、どちらに重みが置かれるかが見どころです。</div><br>
+<a href="https://www.zaikei.co.jp/article/20261223/883783.html" target="_blank" rel="noopener">出典: 財経新聞（フィスコ）「12月22日のNY為替概況」</a> ／ <a href="https://zai.diamond.jp/articles/-/501251" target="_blank" rel="noopener">ザイFX！（フィスコ）「12月22日のNY為替・原油概況」</a> ／ <a href="https://newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html" target="_blank" rel="noopener">AP通信（Newser掲載）「Tech stocks fall and help break Wall Street's 4-day winning streak」</a>
+</div>
+</details>
+</div>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ドル円</span><h2>ドル売りとドル買いの材料が打ち消し合い、161円台で小動き</h2><small>円とドルを動かす材料</small></div>
+
+<div class="item"><div class="num">4</div>
+<details>
+<summary>ドル円は161円60銭台後半。消費者信頼感の悪化でドル売り、原油高でドル買いと綱引き<span class="tag">値動き</span></summary>
+<div class="body">けさ6時のドル円は<b>161円67銭〜68銭</b>で、きのうの同じころ（161円72銭〜73銭）とくらべて<b>5銭の円高</b>と、ほぼ横ばいです（共同通信）。NY市場では、消費者信頼感指数が予想を下回ったことでドルが売られ<b>161円52銭</b>まで下げましたが、中東の緊張で原油がふたたび上がるとドルが買い戻され、<b>161円71銭</b>で終わりました（フィスコ）。ユーロ円は<b>173円03銭〜04銭</b>で、共同通信の前日比は44銭の円高です。
+<div class="memo">💱 <b>メモ</b>：原油が上がると、日本は原油を輸入するためにドルを多く支払うことになり、円が売られやすくなります。米国の指標だけでなく、原油の値段もドル円の材料になります。</div><br>
+<a href="https://www.oanda.jp/lab-education/market_news/kn_2026122302000005/" target="_blank" rel="noopener">出典: 共同通信「為替相場 23日（日本時間6時）」（OANDA掲載）</a> ／ <a href="https://www.zaikei.co.jp/article/20261223/883783.html" target="_blank" rel="noopener">財経新聞（フィスコ）「12月22日のNY為替概況」</a> ／ <a href="https://zai.diamond.jp/articles/-/501251" target="_blank" rel="noopener">ザイFX！（フィスコ）「12月22日のNY為替・原油概況」</a>
+</div>
+</details>
+</div>
+
+<div class="item"><div class="num">5</div>
+<details>
+<summary>予想変動率はさらに下がり2020年2月以来の低さ。焦点はあすの植田総裁の講演<span class="tag">日銀</span></summary>
+<div class="body">みんかぶによると、ドル円の1週間の予想変動率（連載45）は、きのうの約4.40%から<b>約4.08%</b>へさらに下がり、<b>2020年2月以来の低さ</b>になりました。市場では、日銀の次の利上げは早くて3月、遅くとも6月との見方が出ています（みんかぶ）。外為どっとコムは、日銀が先週の会合で利上げしたあとも円安が続いており、植田総裁が会見で次の利上げの時期に触れなかったため、<b>あす24日の講演</b>は、取引の少ないクリスマスイブに相場を動かす材料になりうる、としています。フィスコは、PCE物価が強ければ7月の大きな介入の前の水準である<b>163円台</b>を試す可能性がある一方、介入への警戒が上値を抑える、と見ています。
+<div class="memo">💱 <b>メモ</b>：取引する人が少ない年末年始は、ふだんなら小さな材料でも値が大きく動くことがあります。予想変動率が低いことは「この先も静か」という約束ではありません。</div><br>
+<a href="https://fx.minkabu.jp/news/387862" target="_blank" rel="noopener">出典: みんかぶFX「ドル円、膠着した展開に変化なし＝ＮＹ為替序盤」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/19/055500" target="_blank" rel="noopener">外為どっとコム「日銀利上げ後も円安継続！植田日銀総裁の講演・米11月PCEデフレーターに注目」</a> ／ <a href="https://www.zaikei.co.jp/article/20261219/883274.html" target="_blank" rel="noopener">財経新聞（フィスコ）「来週の相場で注目すべき3つのポイント：米コアPCE価格指数、植田日銀総裁講演、東京CPI」</a>
+</div>
+</details>
+</div>
+
+<div class="chance">
+<div class="head">💡 円側の事情とドル側の事情</div>
+<div class="in"><b>円高の方向の材料</b>：米国の消費者信頼感の大きな悪化、163円近くでの為替介入への警戒、あすの植田総裁の講演で次の利上げに前向きな言葉が出る可能性、25日の東京の物価。<br><b>円安の方向の材料</b>：5%台の米国の長期金利とFRBの来年の利上げの見込み、中東の緊張による原油高、年末で取引が少ないこと。</div>
+</div>
+</section>
+
+<section class="cream">
+<div class="cat"><span class="badge">きょうと今週の予定</span><h2>きょう夜は米国のPCE物価とGDP。あすは植田総裁の講演</h2><small>時刻は日本時間</small></div>
+<ul class="yotei">
+<li><span class="t">12/23（水）8:50</span>日銀 10月の会合の議事要旨</li>
+<li><span class="t">12/23（水）22:30</span><span class="hot">米国 11月のPCE物価指数（コアの予想は前の月比+0.2%・前の年比3.3%）・個人所得と消費／7〜9月期のGDP確定値／耐久財受注</span></li>
+<li><span class="t">12/24（木）0:00</span>米国 11月の新築住宅販売</li>
+<li><span class="t">12/24（木）時刻未定</span><span class="hot">植田日銀総裁が経団連の審議員会で講演</span></li>
+<li><span class="t">12/24（木）22:30</span>米国 新規失業保険申請件数</li>
+<li><span class="t">12/25（金）3:00</span>米国株がクリスマスイブの短縮取引で終了</li>
+<li><span class="t">12/25（金）8:30</span><span class="hot">12月の東京都区部の消費者物価指数</span>／11月の失業率・有効求人倍率</li>
+<li><span class="t">12/25（金）</span>クリスマスで米国・英国・欧州・香港の市場は休場（日本は通常どおり）</li>
+<li><span class="t">12/27（日）</span>中国 11月の工業企業の利益</li>
+</ul>
+<p class="src">※日時は変更されることがあります。出典：<a href="https://www.zaikei.co.jp/article/20261221/883337.html" target="_blank" rel="noopener">財経新聞（フィスコ）「NYの視点：【今週の注目イベント】米・イスラエル首脳会談、米コアPCE、7－月期GDP、東京CPI」</a> ／ <a href="https://www.zaikei.co.jp/article/20261219/883274.html" target="_blank" rel="noopener">財経新聞（フィスコ）「来週の相場で注目すべき3つのポイント」</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/19/055500" target="_blank" rel="noopener">外為どっとコム「来週のドル円見通しと注目経済指標（12/21～12/27）」</a> ／ <a href="https://fx.minkabu.jp/news/387674" target="_blank" rel="noopener">みんかぶFX「来週の主な予定 クリスマス週 米ＰＣＥ価格指数 植田総裁が講演」</a></p>
+</section>
+
+<section class="paper">
+<div class="cat"><span class="badge">ひとこと用語</span><h2>連載46 <em>消費者信頼感指数</em></h2><small>株と為替の基礎を1日1つ</small></div>
+<div class="item"><div class="num">46</div>
+<details>
+<summary>米国の消費者が「景気をどう感じているか」をアンケートで数字にしたもの<span class="tag-gold">用語</span></summary>
+<div class="body">米国の民間の調査機関コンファレンス・ボードが毎月、家計にアンケートをして、いまの景気や仕事の見つけやすさ、半年先の見通しをたずね、1985年を100とした数字で表します。米国の経済の約7割は個人の消費なので、消費者の気持ちは、この先お金を使うかどうかの手がかりとして見られています。たとえるなら、お店の「お客さんの顔色」のようなもので、実際の売り上げ（小売売上高など）より先に変化が出ることがあります。ただし、気持ちと実際の買い物がずれることもあるため、ほかの指標とあわせて見るのがふつうです。</div>
+</details>
+</div>
+</section>
+
+<div class="pull">
+数字が大きく動いた日は、「どの業種が」「どの材料で」動いたかを分けて見ると、全体の姿が落ち着いて見えてきます。
+<small>— 株とドル円デイリー情報</small>
+</div>
+
+<footer>
+<div class="brand">📈 株とドル円デイリー情報</div>
+※公開されているWebの情報を自動で集めて要約したものです。特定の売買をすすめるものではありません。<br>
+数値は出典の時点のもので、遅れや誤りがあることがあります。投資の判断はご自身でお願いします。<br>
+FXはレバレッジにより大きな損失が出るおそれがあります。<br>
+生成: 2026-12-23
+</footer>
+</div>
+<div class="bn"><a href="./">📚 バックナンバー一覧へ戻る</a></div>
+</body>
+</html>
